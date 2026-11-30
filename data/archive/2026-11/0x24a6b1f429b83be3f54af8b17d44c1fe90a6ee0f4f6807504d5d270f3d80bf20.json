@@ -1,0 +1,64 @@
+{
+  "conditionId": "0x24a6b1f429b83be3f54af8b17d44c1fe90a6ee0f4f6807504d5d270f3d80bf20",
+  "slug": "nba-atl-nyk-2026-11-29-points-og-anunoby-14pt5",
+  "question": "OG Anunoby: Points O/U 14.5",
+  "eventSlug": "nba-atl-nyk-2026-11-29",
+  "eventTitle": "Hawks vs. Knicks",
+  "eventId": "1392370",
+  "clobTokenIds": [
+    "88342214529742449953166310511773605396601560669302731128212536732640603284499",
+    "52376061875491006552898023342368052913456876984059973133967811955597756456842"
+  ],
+  "outcomes": [
+    "Yes",
+    "No"
+  ],
+  "endDate": "2026-11-29T23:00:00Z",
+  "negRisk": false,
+  "tags": [
+    {
+      "id": "1",
+      "label": "Sports",
+      "slug": "sports",
+      "forceShow": false,
+      "publishedAt": "2023-10-24 22:37:50.296+00",
+      "updatedBy": 15,
+      "createdAt": "2023-10-24T22:37:50.31Z",
+      "updatedAt": "2026-04-17T20:47:16.461062Z",
+      "forceHide": true
+    },
+    {
+      "id": "745",
+      "label": "NBA",
+      "slug": "nba",
+      "forceShow": false,
+      "publishedAt": "2023-12-18 18:24:38.08+00",
+      "createdAt": "2023-12-18T18:24:38.098Z",
+      "updatedAt": "2026-04-17T17:28:34.430568Z"
+    },
+    {
+      "id": "100639",
+      "label": "Games",
+      "slug": "games",
+      "forceShow": false,
+      "createdAt": "2024-09-23T22:41:37.670714Z",
+      "updatedAt": "2026-03-09T22:28:03.358133Z"
+    },
+    {
+      "id": "28",
+      "label": "Basketball",
+      "slug": "basketball",
+      "forceShow": false,
+      "publishedAt": "2023-11-02 21:04:25.152+00",
+      "createdAt": "2023-11-02T21:04:25.158Z",
+      "updatedAt": "2026-04-17T20:16:02.304942Z"
+    }
+  ],
+  "resolved": true,
+  "resolvedAt": "2026-11-30T02:38:50Z",
+  "history": [
+{"timestamp":"2026-11-29T12:42:46Z","impliedProbability":0.355,"volume24hr":0.0,"volume":null,"liquidity":1437.8225,"spread":0.17,"oneDayPriceChange":null,"oneWeekPriceChange":null},
+{"timestamp":"2026-11-29T20:59:45Z","impliedProbability":0.29,"volume24hr":1146.55722,"volume":1146.55722,"liquidity":2739.8283,"spread":0.12,"oneDayPriceChange":null,"oneWeekPriceChange":null},
+{"timestamp":"2026-11-30T02:38:50Z","impliedProbability":0.0,"volume24hr":1283.55722,"volume":1283.55722,"liquidity":0.0,"spread":0.001,"oneDayPriceChange":null,"oneWeekPriceChange":null}
+  ]
+}

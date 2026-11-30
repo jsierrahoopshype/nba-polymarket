@@ -1,0 +1,68 @@
+{
+  "conditionId": "0xf42cd0001b52cd46ca67daacc74e57047a7137d863a71e6bd1e5d5514d1a93df",
+  "slug": "nba-lal-mem-2026-11-29-spread-away-3pt5",
+  "question": "Spread: Lakers (-3.5)",
+  "eventSlug": "nba-lal-mem-2026-11-29",
+  "eventTitle": "Lakers vs. Grizzlies",
+  "eventId": "1392363",
+  "clobTokenIds": [
+    "25925409300810043378068589560867130688024512951433604913999027252291082819867",
+    "28920646251170179153577701692431802040273175076861179932254020143140683335184"
+  ],
+  "outcomes": [
+    "Lakers",
+    "Grizzlies"
+  ],
+  "endDate": "2026-11-29T21:00:00Z",
+  "negRisk": false,
+  "tags": [
+    {
+      "id": "1",
+      "label": "Sports",
+      "slug": "sports",
+      "forceShow": false,
+      "publishedAt": "2023-10-24 22:37:50.296+00",
+      "updatedBy": 15,
+      "createdAt": "2023-10-24T22:37:50.31Z",
+      "updatedAt": "2026-04-17T20:47:16.461062Z",
+      "forceHide": true
+    },
+    {
+      "id": "745",
+      "label": "NBA",
+      "slug": "nba",
+      "forceShow": false,
+      "publishedAt": "2023-12-18 18:24:38.08+00",
+      "createdAt": "2023-12-18T18:24:38.098Z",
+      "updatedAt": "2026-04-17T17:28:34.430568Z"
+    },
+    {
+      "id": "100639",
+      "label": "Games",
+      "slug": "games",
+      "forceShow": false,
+      "createdAt": "2024-09-23T22:41:37.670714Z",
+      "updatedAt": "2026-03-09T22:28:03.358133Z"
+    },
+    {
+      "id": "28",
+      "label": "Basketball",
+      "slug": "basketball",
+      "forceShow": false,
+      "publishedAt": "2023-11-02 21:04:25.152+00",
+      "createdAt": "2023-11-02T21:04:25.158Z",
+      "updatedAt": "2026-04-17T20:16:02.304942Z"
+    }
+  ],
+  "resolved": true,
+  "resolvedAt": "2026-11-30T02:38:50Z",
+  "history": [
+{"timestamp":"2026-11-28T21:00:30Z","impliedProbability":0.51,"volume24hr":null,"volume":null,"liquidity":null,"spread":null,"oneDayPriceChange":null,"oneWeekPriceChange":null},
+{"timestamp":"2026-11-28T22:59:47Z","impliedProbability":0.5,"volume24hr":0.0,"volume":null,"liquidity":4824.7289,"spread":0.02,"oneDayPriceChange":null,"oneWeekPriceChange":null},
+{"timestamp":"2026-11-28T23:00:18Z","impliedProbability":0.505,"volume24hr":null,"volume":null,"liquidity":null,"spread":null,"oneDayPriceChange":null,"oneWeekPriceChange":null},
+{"timestamp":"2026-11-29T03:41:05Z","impliedProbability":0.515,"volume24hr":405.449774,"volume":405.44977400000005,"liquidity":31699.5672,"spread":0.01,"oneDayPriceChange":null,"oneWeekPriceChange":null},
+{"timestamp":"2026-11-29T12:42:46Z","impliedProbability":0.515,"volume24hr":9727.505721,"volume":5493.897084000001,"liquidity":86346.6007,"spread":0.01,"oneDayPriceChange":null,"oneWeekPriceChange":null},
+{"timestamp":"2026-11-29T20:59:45Z","impliedProbability":0.545,"volume24hr":17881.360696,"volume":17881.360696000003,"liquidity":319091.6365,"spread":0.01,"oneDayPriceChange":0.035,"oneWeekPriceChange":null},
+{"timestamp":"2026-11-30T02:38:50Z","impliedProbability":1.0,"volume24hr":33348.710045,"volume":33754.159819,"liquidity":null,"spread":0.001,"oneDayPriceChange":0.4845,"oneWeekPriceChange":null}
+  ]
+}
