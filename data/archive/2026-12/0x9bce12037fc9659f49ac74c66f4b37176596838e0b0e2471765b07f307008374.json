@@ -1,0 +1,65 @@
+{
+  "conditionId": "0x9bce12037fc9659f49ac74c66f4b37176596838e0b0e2471765b07f307008374",
+  "slug": "nba-was-cha-2026-11-30-total-214pt5",
+  "question": "Wizards vs. Hornets: O/U 214.5",
+  "eventSlug": "nba-was-cha-2026-11-30",
+  "eventTitle": "Wizards vs. Hornets",
+  "eventId": "1399820",
+  "clobTokenIds": [
+    "57253440280800404212118547787099339633711418174560218541985982657810551018412",
+    "81772829383828757489894909014438812419190549251203835001133112741464295578961"
+  ],
+  "outcomes": [
+    "Over",
+    "Under"
+  ],
+  "endDate": "2026-12-01T00:00:00Z",
+  "negRisk": false,
+  "tags": [
+    {
+      "id": "1",
+      "label": "Sports",
+      "slug": "sports",
+      "forceShow": false,
+      "publishedAt": "2023-10-24 22:37:50.296+00",
+      "updatedBy": 15,
+      "createdAt": "2023-10-24T22:37:50.31Z",
+      "updatedAt": "2026-04-17T20:47:16.461062Z",
+      "forceHide": true
+    },
+    {
+      "id": "745",
+      "label": "NBA",
+      "slug": "nba",
+      "forceShow": false,
+      "publishedAt": "2023-12-18 18:24:38.08+00",
+      "createdAt": "2023-12-18T18:24:38.098Z",
+      "updatedAt": "2026-04-17T17:28:34.430568Z"
+    },
+    {
+      "id": "100639",
+      "label": "Games",
+      "slug": "games",
+      "forceShow": false,
+      "createdAt": "2024-09-23T22:41:37.670714Z",
+      "updatedAt": "2026-03-09T22:28:03.358133Z"
+    },
+    {
+      "id": "28",
+      "label": "Basketball",
+      "slug": "basketball",
+      "forceShow": false,
+      "publishedAt": "2023-11-02 21:04:25.152+00",
+      "createdAt": "2023-11-02T21:04:25.158Z",
+      "updatedAt": "2026-04-17T20:16:02.304942Z"
+    }
+  ],
+  "resolved": true,
+  "resolvedAt": "2026-12-01T02:59:14Z",
+  "history": [
+{"timestamp":"2026-11-30T01:00:39Z","impliedProbability":0.705,"volume24hr":null,"volume":null,"liquidity":null,"spread":null,"oneDayPriceChange":null,"oneWeekPriceChange":null},
+{"timestamp":"2026-11-30T02:39:11Z","impliedProbability":0.57,"volume24hr":null,"volume":null,"liquidity":null,"spread":null,"oneDayPriceChange":null,"oneWeekPriceChange":null},
+{"timestamp":"2026-11-30T12:21:55Z","impliedProbability":0.485,"volume24hr":4182.935921,"volume":4182.935921,"liquidity":53281.5378,"spread":0.01,"oneDayPriceChange":null,"oneWeekPriceChange":null},
+{"timestamp":"2026-12-01T02:59:14Z","impliedProbability":1.0,"volume24hr":56930.02470200001,"volume":58903.017733,"liquidity":null,"spread":0.001,"oneDayPriceChange":0.4095,"oneWeekPriceChange":null}
+  ]
+}
