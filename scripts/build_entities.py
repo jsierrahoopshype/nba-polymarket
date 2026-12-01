@@ -26,6 +26,7 @@ Usage:
 
 import json
 import re
+from datetime import date, datetime, timezone
 from pathlib import Path
 
 # Single source of truth for the question-derived "clean" slug, so the alias
@@ -96,6 +97,20 @@ TEAMS = {
     "UTA": (1610612762, "Utah Jazz", "Jazz", "utah-jazz", ["jazz", "utah"]),
     "WAS": (1610612764, "Washington Wizards", "Wizards", "washington-wizards", ["wizards", "wiz", "washington"]),
 }
+
+# Market pages are kept out of Google's index: every page under
+# /polymarket/market/ carries this tag (thin ~9-word shells before JS, almost no
+# search traffic). "follow" keeps link equity flowing to hub/team/player pages.
+# Only market_page() emits it; entity, directory and hub pages must not.
+MARKET_ROBOTS_META = '<meta name="robots" content="noindex, follow">\n'
+
+# Last day (UTC build date, inclusive) the sitemap still lists market URLs.
+# When market pages went noindex, the market URLs already in the sitemap were
+# kept (their lastmod moved to the go-live date, because the pages changed) so
+# Google recrawls them soon and sees the noindex tag. From the day after this
+# date every build leaves all market URLs out. Market pages first created after
+# the noindex change never enter the sitemap at all.
+MARKET_SITEMAP_LAST_DAY = date(2027, 1, 5)
 
 # --- text matching -----------------------------------------------------------
 
@@ -379,6 +394,7 @@ def market_page(m):
         '<meta name="viewport" content="width=device-width, initial-scale=1">\n'
         f'<title>{esc(q)} — NBA Polymarket odds | HoopsMatic</title>\n'
         f'<meta name="description" content="{esc(desc)}">\n'
+        + MARKET_ROBOTS_META +
         f'<link rel="canonical" href="{SITE_BASE}/docs/market/{esc(slug)}/">\n'
         '<link rel="preconnect" href="https://fonts.googleapis.com">\n'
         '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n'
@@ -402,13 +418,25 @@ def market_page(m):
 
 # --- sitemap -----------------------------------------------------------------
 
-def sitemap_keys(players, market_slugs):
-    """Sitemap URL keys (paths under SITEMAP_BASE), in sitemap order."""
+def sitemap_keys(players, market_keys=()):
+    """Sitemap URL keys (paths under SITEMAP_BASE), in sitemap order.
+    market_keys: the "market/<slug>/" keys to list (see sitemap_market_keys)."""
     keys = ["", "movers.html", "resolved.html", "players/", "teams/"]
     keys += [f"player/{p['slug']}/" for p in players]
     keys += [f"team/{t[3]}/" for t in TEAMS.values()]
-    keys += [f"market/{s}/" for s in sorted(market_slugs)]
+    keys += sorted(market_keys)
     return keys
+
+
+def sitemap_market_keys(state, build_date):
+    """Market URLs the sitemap may still list: only the ones already in the
+    sitemap state (i.e. listed before market pages went noindex), and only up to
+    MARKET_SITEMAP_LAST_DAY. New markets are never added; after the cutoff the
+    list is empty, and update_state then drops them from the state too."""
+    if build_date > MARKET_SITEMAP_LAST_DAY:
+        return []
+    return sorted(k for k in state
+                  if k.startswith("market/") and key_to_file(k).is_file())
 
 
 def key_to_file(key):
@@ -429,7 +457,11 @@ def page_hash(key):
 
 # --- main --------------------------------------------------------------------
 
-def main():
+def main(build_date=None):
+    """build_date: UTC date of this build (default: today); drives the market
+    sitemap cutoff. Tests pass a fixed date."""
+    if build_date is None:
+        build_date = datetime.now(timezone.utc).date()
     index = json.loads(INDEX_PATH.read_text(encoding="utf-8"))
     markets = index.get("markets", [])
     players = load_roster()
@@ -558,9 +590,12 @@ def main():
     # sitemap.xml: hoopsmatic.com URLs, each with an accurate per-URL lastmod
     # (moves only when that page's content hash changes; state in
     # data/sitemap_lastmod.json). Keys are paths under SITEMAP_BASE.
-    keys = sitemap_keys(players, market_slugs)
+    # Market URLs: only those already listed, and only until
+    # MARKET_SITEMAP_LAST_DAY (market pages are noindex).
+    old_state = slm.load_state(SITEMAP_STATE_PATH)
+    keys = sitemap_keys(players, sitemap_market_keys(old_state, build_date))
     entries = [(k, page_hash(k)) for k in keys]
-    lastmods, state = slm.update_state(entries, slm.load_state(SITEMAP_STATE_PATH), slm.now_iso())
+    lastmods, state = slm.update_state(entries, old_state, slm.now_iso())
     write_if_changed(SITEMAP_STATE_PATH, slm.dump_state(state), stats)
     write_if_changed(DOCS_DIR / "sitemap.xml", slm.render_sitemap(keys, lastmods), stats)
 
