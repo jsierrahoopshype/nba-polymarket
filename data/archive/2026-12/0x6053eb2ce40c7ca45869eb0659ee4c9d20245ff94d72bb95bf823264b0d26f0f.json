@@ -1,0 +1,66 @@
+{
+  "conditionId": "0x6053eb2ce40c7ca45869eb0659ee4c9d20245ff94d72bb95bf823264b0d26f0f",
+  "slug": "nba-okc-bkn-2026-11-30-spread-home-18pt5",
+  "question": "Spread: Nets (-18.5)",
+  "eventSlug": "nba-okc-bkn-2026-11-30",
+  "eventTitle": "Thunder vs. Nets",
+  "eventId": "1399823",
+  "clobTokenIds": [
+    "66386924201117097616995455738001031486799322332998541167124965080726787490002",
+    "91110006462863673323584398031412407883642257168144339681991413387442469889055"
+  ],
+  "outcomes": [
+    "Nets",
+    "Thunder"
+  ],
+  "endDate": "2026-12-01T00:30:00Z",
+  "negRisk": false,
+  "tags": [
+    {
+      "id": "1",
+      "label": "Sports",
+      "slug": "sports",
+      "forceShow": false,
+      "publishedAt": "2023-10-24 22:37:50.296+00",
+      "updatedBy": 15,
+      "createdAt": "2023-10-24T22:37:50.31Z",
+      "updatedAt": "2026-04-17T20:47:16.461062Z",
+      "forceHide": true
+    },
+    {
+      "id": "745",
+      "label": "NBA",
+      "slug": "nba",
+      "forceShow": false,
+      "publishedAt": "2023-12-18 18:24:38.08+00",
+      "createdAt": "2023-12-18T18:24:38.098Z",
+      "updatedAt": "2026-04-17T17:28:34.430568Z"
+    },
+    {
+      "id": "100639",
+      "label": "Games",
+      "slug": "games",
+      "forceShow": false,
+      "createdAt": "2024-09-23T22:41:37.670714Z",
+      "updatedAt": "2026-03-09T22:28:03.358133Z"
+    },
+    {
+      "id": "28",
+      "label": "Basketball",
+      "slug": "basketball",
+      "forceShow": false,
+      "publishedAt": "2023-11-02 21:04:25.152+00",
+      "createdAt": "2023-11-02T21:04:25.158Z",
+      "updatedAt": "2026-04-17T20:16:02.304942Z"
+    }
+  ],
+  "resolved": true,
+  "resolvedAt": "2026-12-01T08:58:25Z",
+  "history": [
+{"timestamp":"2026-11-30T01:00:40Z","impliedProbability":0.335,"volume24hr":null,"volume":null,"liquidity":null,"spread":null,"oneDayPriceChange":null,"oneWeekPriceChange":null},
+{"timestamp":"2026-11-30T02:38:50Z","impliedProbability":0.15,"volume24hr":0.0,"volume":null,"liquidity":38.378,"spread":0.3,"oneDayPriceChange":null,"oneWeekPriceChange":null},
+{"timestamp":"2026-11-30T12:21:55Z","impliedProbability":0.016,"volume24hr":0.0,"volume":null,"liquidity":11711.95334,"spread":0.028,"oneDayPriceChange":null,"oneWeekPriceChange":null},
+{"timestamp":"2026-12-01T02:59:14Z","impliedProbability":0.0005,"volume24hr":120.0,"volume":120.0,"liquidity":41236.04897,"spread":0.001,"oneDayPriceChange":-0.1845,"oneWeekPriceChange":null},
+{"timestamp":"2026-12-01T08:58:25Z","impliedProbability":0.0,"volume24hr":120.0,"volume":120.0,"liquidity":0.0,"spread":0.001,"oneDayPriceChange":-0.0495,"oneWeekPriceChange":null}
+  ]
+}

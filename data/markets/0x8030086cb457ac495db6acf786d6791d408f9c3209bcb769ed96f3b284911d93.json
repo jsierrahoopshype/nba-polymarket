@@ -1,0 +1,63 @@
+{
+  "conditionId": "0x8030086cb457ac495db6acf786d6791d408f9c3209bcb769ed96f3b284911d93",
+  "slug": "nba-ind-cle-2026-12-01-threes-obi-toppin-1pt5",
+  "question": "Obi Toppin: 3-Pointers Made O/U 1.5",
+  "eventSlug": "nba-ind-cle-2026-12-01",
+  "eventTitle": "Pacers vs. Cavaliers",
+  "eventId": "1407266",
+  "clobTokenIds": [
+    "112343196122189666539593781341470753536643668382746596555265090604017961672838",
+    "58915616250893910789578377674050835745757410802390078261662808166155783556786"
+  ],
+  "outcomes": [
+    "Yes",
+    "No"
+  ],
+  "endDate": "2026-12-02T00:00:00Z",
+  "negRisk": false,
+  "tags": [
+    {
+      "id": "1",
+      "label": "Sports",
+      "slug": "sports",
+      "forceShow": false,
+      "publishedAt": "2023-10-24 22:37:50.296+00",
+      "updatedBy": 15,
+      "createdAt": "2023-10-24T22:37:50.31Z",
+      "updatedAt": "2026-04-17T20:47:16.461062Z",
+      "forceHide": true
+    },
+    {
+      "id": "745",
+      "label": "NBA",
+      "slug": "nba",
+      "forceShow": false,
+      "publishedAt": "2023-12-18 18:24:38.08+00",
+      "createdAt": "2023-12-18T18:24:38.098Z",
+      "updatedAt": "2026-04-17T17:28:34.430568Z"
+    },
+    {
+      "id": "100639",
+      "label": "Games",
+      "slug": "games",
+      "forceShow": false,
+      "createdAt": "2024-09-23T22:41:37.670714Z",
+      "updatedAt": "2026-03-09T22:28:03.358133Z"
+    },
+    {
+      "id": "28",
+      "label": "Basketball",
+      "slug": "basketball",
+      "forceShow": false,
+      "publishedAt": "2023-11-02 21:04:25.152+00",
+      "createdAt": "2023-11-02T21:04:25.158Z",
+      "updatedAt": "2026-04-17T20:16:02.304942Z"
+    }
+  ],
+  "resolved": false,
+  "resolvedAt": null,
+  "history": [
+{"timestamp":"2026-12-01T08:00:10Z","impliedProbability":0.225,"volume24hr":null,"volume":null,"liquidity":null,"spread":null,"oneDayPriceChange":null,"oneWeekPriceChange":null},
+{"timestamp":"2026-12-01T08:58:25Z","impliedProbability":0.225,"volume24hr":0.0,"volume":null,"liquidity":459.1364,"spread":0.43,"oneDayPriceChange":null,"oneWeekPriceChange":null}
+  ]
+}
