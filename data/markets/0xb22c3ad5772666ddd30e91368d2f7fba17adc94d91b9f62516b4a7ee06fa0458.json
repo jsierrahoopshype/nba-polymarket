@@ -1,0 +1,64 @@
+{
+  "conditionId": "0xb22c3ad5772666ddd30e91368d2f7fba17adc94d91b9f62516b4a7ee06fa0458",
+  "slug": "nba-cle-chi-2026-12-03-1h-spread-away-15pt5",
+  "question": "1H Spread: Cavaliers (-15.5)",
+  "eventSlug": "nba-cle-chi-2026-12-03",
+  "eventTitle": "Cavaliers vs. Bulls",
+  "eventId": "1422277",
+  "clobTokenIds": [
+    "39384319710660723549776163246992218945665211950384863376201564140075120929899",
+    "54505683577516011735518955853956715450719969769810498244469189926715635945317"
+  ],
+  "outcomes": [
+    "Cavaliers",
+    "Bulls"
+  ],
+  "endDate": "2026-12-04T01:00:00Z",
+  "negRisk": false,
+  "tags": [
+    {
+      "id": "1",
+      "label": "Sports",
+      "slug": "sports",
+      "forceShow": false,
+      "publishedAt": "2023-10-24 22:37:50.296+00",
+      "updatedBy": 15,
+      "createdAt": "2023-10-24T22:37:50.31Z",
+      "updatedAt": "2026-04-17T20:47:16.461062Z",
+      "forceHide": true
+    },
+    {
+      "id": "745",
+      "label": "NBA",
+      "slug": "nba",
+      "forceShow": false,
+      "publishedAt": "2023-12-18 18:24:38.08+00",
+      "createdAt": "2023-12-18T18:24:38.098Z",
+      "updatedAt": "2026-04-17T17:28:34.430568Z"
+    },
+    {
+      "id": "100639",
+      "label": "Games",
+      "slug": "games",
+      "forceShow": false,
+      "createdAt": "2024-09-23T22:41:37.670714Z",
+      "updatedAt": "2026-03-09T22:28:03.358133Z"
+    },
+    {
+      "id": "28",
+      "label": "Basketball",
+      "slug": "basketball",
+      "forceShow": false,
+      "publishedAt": "2023-11-02 21:04:25.152+00",
+      "createdAt": "2023-11-02T21:04:25.158Z",
+      "updatedAt": "2026-04-17T20:16:02.304942Z"
+    }
+  ],
+  "resolved": false,
+  "resolvedAt": null,
+  "history": [
+{"timestamp":"2026-12-03T15:00:07Z","impliedProbability":0.335,"volume24hr":null,"volume":null,"liquidity":null,"spread":null,"oneDayPriceChange":null,"oneWeekPriceChange":null},
+{"timestamp":"2026-12-03T16:00:36Z","impliedProbability":0.1,"volume24hr":null,"volume":null,"liquidity":null,"spread":null,"oneDayPriceChange":null,"oneWeekPriceChange":null},
+{"timestamp":"2026-12-03T18:28:29Z","impliedProbability":0.1,"volume24hr":0.0,"volume":null,"liquidity":6458.8946,"spread":0.06,"oneDayPriceChange":null,"oneWeekPriceChange":null}
+  ]
+}

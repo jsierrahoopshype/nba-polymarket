@@ -1,0 +1,64 @@
+{
+  "conditionId": "0x0ad65232097a1bbe36dd704b5149fb8f4ffba7558fe41baf1ae15f32641c81dc",
+  "slug": "nba-ind-cle-2026-12-01-assists-andrew-nembhard-9pt5",
+  "question": "Andrew Nembhard: Assists O/U 9.5",
+  "eventSlug": "nba-ind-cle-2026-12-01",
+  "eventTitle": "Pacers vs. Cavaliers",
+  "eventId": "1407266",
+  "clobTokenIds": [
+    "104380546730493753608440317321974428717431472882770619305061943113806310830799",
+    "10317554358717649706143674955586706321990299767948408130172507665263118312467"
+  ],
+  "outcomes": [
+    "Yes",
+    "No"
+  ],
+  "endDate": "2026-12-02T00:00:00Z",
+  "negRisk": false,
+  "tags": [
+    {
+      "id": "1",
+      "label": "Sports",
+      "slug": "sports",
+      "forceShow": false,
+      "publishedAt": "2023-10-24 22:37:50.296+00",
+      "updatedBy": 15,
+      "createdAt": "2023-10-24T22:37:50.31Z",
+      "updatedAt": "2026-04-17T20:47:16.461062Z",
+      "forceHide": true
+    },
+    {
+      "id": "745",
+      "label": "NBA",
+      "slug": "nba",
+      "forceShow": false,
+      "publishedAt": "2023-12-18 18:24:38.08+00",
+      "createdAt": "2023-12-18T18:24:38.098Z",
+      "updatedAt": "2026-04-17T17:28:34.430568Z"
+    },
+    {
+      "id": "100639",
+      "label": "Games",
+      "slug": "games",
+      "forceShow": false,
+      "createdAt": "2024-09-23T22:41:37.670714Z",
+      "updatedAt": "2026-03-09T22:28:03.358133Z"
+    },
+    {
+      "id": "28",
+      "label": "Basketball",
+      "slug": "basketball",
+      "forceShow": false,
+      "publishedAt": "2023-11-02 21:04:25.152+00",
+      "createdAt": "2023-11-02T21:04:25.158Z",
+      "updatedAt": "2026-04-17T20:16:02.304942Z"
+    }
+  ],
+  "resolved": true,
+  "resolvedAt": "2026-12-03T18:28:29Z",
+  "history": [
+{"timestamp":"2026-12-01T08:58:25Z","impliedProbability":0.085,"volume24hr":0.0,"volume":null,"liquidity":71.0907,"spread":0.15,"oneDayPriceChange":null,"oneWeekPriceChange":null},
+{"timestamp":"2026-12-01T20:50:53Z","impliedProbability":0.075,"volume24hr":0.0,"volume":null,"liquidity":1615.7942,"spread":0.13,"oneDayPriceChange":null,"oneWeekPriceChange":null},
+{"timestamp":"2026-12-03T18:28:29Z","impliedProbability":0.0,"volume24hr":0.0,"volume":null,"liquidity":0.0,"spread":0.001,"oneDayPriceChange":null,"oneWeekPriceChange":null}
+  ]
+}

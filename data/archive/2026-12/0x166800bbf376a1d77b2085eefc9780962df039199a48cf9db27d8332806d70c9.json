@@ -1,0 +1,66 @@
+{
+  "conditionId": "0x166800bbf376a1d77b2085eefc9780962df039199a48cf9db27d8332806d70c9",
+  "slug": "nba-min-por-2026-12-01-spread-home-19pt5",
+  "question": "Spread: Trail Blazers (-19.5)",
+  "eventSlug": "nba-min-por-2026-12-01",
+  "eventTitle": "Timberwolves vs. Trail Blazers",
+  "eventId": "1407274",
+  "clobTokenIds": [
+    "95634383207264491732738743522015178234561767246136811801562750258263305155141",
+    "6244598963246712333780690224212999229194294701307063781253695550005294223482"
+  ],
+  "outcomes": [
+    "Trail Blazers",
+    "Timberwolves"
+  ],
+  "endDate": "2026-12-02T04:00:00Z",
+  "negRisk": false,
+  "tags": [
+    {
+      "id": "1",
+      "label": "Sports",
+      "slug": "sports",
+      "forceShow": false,
+      "publishedAt": "2023-10-24 22:37:50.296+00",
+      "updatedBy": 15,
+      "createdAt": "2023-10-24T22:37:50.31Z",
+      "updatedAt": "2026-04-17T20:47:16.461062Z",
+      "forceHide": true
+    },
+    {
+      "id": "745",
+      "label": "NBA",
+      "slug": "nba",
+      "forceShow": false,
+      "publishedAt": "2023-12-18 18:24:38.08+00",
+      "createdAt": "2023-12-18T18:24:38.098Z",
+      "updatedAt": "2026-04-17T17:28:34.430568Z"
+    },
+    {
+      "id": "100639",
+      "label": "Games",
+      "slug": "games",
+      "forceShow": false,
+      "createdAt": "2024-09-23T22:41:37.670714Z",
+      "updatedAt": "2026-03-09T22:28:03.358133Z"
+    },
+    {
+      "id": "28",
+      "label": "Basketball",
+      "slug": "basketball",
+      "forceShow": false,
+      "publishedAt": "2023-11-02 21:04:25.152+00",
+      "createdAt": "2023-11-02T21:04:25.158Z",
+      "updatedAt": "2026-04-17T20:16:02.304942Z"
+    }
+  ],
+  "resolved": true,
+  "resolvedAt": "2026-12-03T18:28:29Z",
+  "history": [
+{"timestamp":"2026-12-01T02:59:14Z","impliedProbability":0.3,"volume24hr":0.0,"volume":null,"liquidity":687.76,"spread":0.56,"oneDayPriceChange":null,"oneWeekPriceChange":null},
+{"timestamp":"2026-12-01T03:04:15Z","impliedProbability":0.425,"volume24hr":null,"volume":null,"liquidity":null,"spread":null,"oneDayPriceChange":null,"oneWeekPriceChange":null},
+{"timestamp":"2026-12-01T08:58:25Z","impliedProbability":0.09,"volume24hr":0.0,"volume":null,"liquidity":8828.9816,"spread":0.06,"oneDayPriceChange":null,"oneWeekPriceChange":null},
+{"timestamp":"2026-12-01T20:50:53Z","impliedProbability":0.095,"volume24hr":0.0,"volume":null,"liquidity":18146.1101,"spread":0.03,"oneDayPriceChange":null,"oneWeekPriceChange":null},
+{"timestamp":"2026-12-03T18:28:29Z","impliedProbability":0.0,"volume24hr":0.0,"volume":71.0808,"liquidity":null,"spread":0.001,"oneDayPriceChange":-0.0895,"oneWeekPriceChange":null}
+  ]
+}
