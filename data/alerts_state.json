@@ -1,6 +1,11 @@
 {
   "date": "2026-12-04",
-  "instant_sent": {},
+  "instant_sent": {
+    "0xcadc5659b9c7aadb8a9d688e2ddae935713446d19dbb01a76872617f618ad9fe": {
+      "ts": "2026-12-04T18:30:16Z",
+      "kind": "swing"
+    }
+  },
   "digest_sent_for": "2026-06-29",
   "digest3": {
     "sent": [
@@ -29,6 +34,10 @@
     "0x9fdd044a58c60de1adfc85582c31852b3f34ba680270f0967fde73daf97c92eb": {
       "ts": "2026-12-04T10:30:54Z",
       "p": 0.335
+    },
+    "0xcadc5659b9c7aadb8a9d688e2ddae935713446d19dbb01a76872617f618ad9fe": {
+      "ts": "2026-12-04T18:30:16Z",
+      "p": 0.245
     }
   }
 }
