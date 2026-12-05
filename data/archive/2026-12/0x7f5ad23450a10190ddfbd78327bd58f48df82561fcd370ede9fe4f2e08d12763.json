@@ -1,0 +1,78 @@
+{
+  "conditionId": "0x7f5ad23450a10190ddfbd78327bd58f48df82561fcd370ede9fe4f2e08d12763",
+  "slug": "nba-sas-dal-2026-12-04-rebounds-cooper-flagg-6pt5",
+  "question": "Cooper Flagg: Rebounds O/U 6.5",
+  "eventSlug": "nba-sas-dal-2026-12-04",
+  "eventTitle": "Spurs vs. Mavericks",
+  "eventId": "1471747",
+  "clobTokenIds": [
+    "13405577700844673494635991000692521034367148465309250618230004191128299560927",
+    "46413947357932288835101869439809228174476144213346474440420697930374794727909"
+  ],
+  "outcomes": [
+    "Yes",
+    "No"
+  ],
+  "endDate": "2026-12-05T02:30:00Z",
+  "negRisk": false,
+  "tags": [
+    {
+      "id": "1",
+      "label": "Sports",
+      "slug": "sports",
+      "forceShow": false,
+      "publishedAt": "2023-10-24 22:37:50.296+00",
+      "updatedBy": 15,
+      "createdAt": "2023-10-24T22:37:50.31Z",
+      "updatedAt": "2026-04-17T20:47:16.461062Z",
+      "forceHide": true
+    },
+    {
+      "id": "745",
+      "label": "NBA",
+      "slug": "nba",
+      "forceShow": false,
+      "publishedAt": "2023-12-18 18:24:38.08+00",
+      "createdAt": "2023-12-18T18:24:38.098Z",
+      "updatedAt": "2026-04-17T17:28:34.430568Z"
+    },
+    {
+      "id": "100639",
+      "label": "Games",
+      "slug": "games",
+      "forceShow": false,
+      "createdAt": "2024-09-23T22:41:37.670714Z",
+      "updatedAt": "2026-03-09T22:28:03.358133Z"
+    },
+    {
+      "id": "28",
+      "label": "Basketball",
+      "slug": "basketball",
+      "forceShow": false,
+      "publishedAt": "2023-11-02 21:04:25.152+00",
+      "createdAt": "2023-11-02T21:04:25.158Z",
+      "updatedAt": "2026-04-17T20:16:02.304942Z"
+    }
+  ],
+  "resolved": true,
+  "resolvedAt": "2026-12-05T09:16:12Z",
+  "history": [
+{"timestamp":"2026-12-03T04:00:49Z","impliedProbability":0.5,"volume24hr":null,"volume":null,"liquidity":null,"spread":null,"oneDayPriceChange":null,"oneWeekPriceChange":null},
+{"timestamp":"2026-12-03T05:00:24Z","impliedProbability":0.5,"volume24hr":null,"volume":null,"liquidity":null,"spread":null,"oneDayPriceChange":null,"oneWeekPriceChange":null},
+{"timestamp":"2026-12-03T06:00:49Z","impliedProbability":0.5,"volume24hr":null,"volume":null,"liquidity":null,"spread":null,"oneDayPriceChange":null,"oneWeekPriceChange":null},
+{"timestamp":"2026-12-03T07:00:29Z","impliedProbability":0.5,"volume24hr":null,"volume":null,"liquidity":null,"spread":null,"oneDayPriceChange":null,"oneWeekPriceChange":null},
+{"timestamp":"2026-12-03T08:00:14Z","impliedProbability":0.5,"volume24hr":null,"volume":null,"liquidity":null,"spread":null,"oneDayPriceChange":null,"oneWeekPriceChange":null},
+{"timestamp":"2026-12-03T09:00:16Z","impliedProbability":0.5,"volume24hr":null,"volume":null,"liquidity":null,"spread":null,"oneDayPriceChange":null,"oneWeekPriceChange":null},
+{"timestamp":"2026-12-03T10:00:14Z","impliedProbability":0.5,"volume24hr":null,"volume":null,"liquidity":null,"spread":null,"oneDayPriceChange":null,"oneWeekPriceChange":null},
+{"timestamp":"2026-12-03T11:00:10Z","impliedProbability":0.5,"volume24hr":null,"volume":null,"liquidity":null,"spread":null,"oneDayPriceChange":null,"oneWeekPriceChange":null},
+{"timestamp":"2026-12-03T12:00:57Z","impliedProbability":0.5,"volume24hr":null,"volume":null,"liquidity":null,"spread":null,"oneDayPriceChange":null,"oneWeekPriceChange":null},
+{"timestamp":"2026-12-03T13:00:26Z","impliedProbability":0.5,"volume24hr":null,"volume":null,"liquidity":null,"spread":null,"oneDayPriceChange":null,"oneWeekPriceChange":null},
+{"timestamp":"2026-12-03T15:00:04Z","impliedProbability":0.305,"volume24hr":null,"volume":null,"liquidity":null,"spread":null,"oneDayPriceChange":null,"oneWeekPriceChange":null},
+{"timestamp":"2026-12-03T16:00:35Z","impliedProbability":0.295,"volume24hr":null,"volume":null,"liquidity":null,"spread":null,"oneDayPriceChange":null,"oneWeekPriceChange":null},
+{"timestamp":"2026-12-03T18:32:34Z","impliedProbability":0.29,"volume24hr":null,"volume":null,"liquidity":null,"spread":null,"oneDayPriceChange":null,"oneWeekPriceChange":null},
+{"timestamp":"2026-12-04T09:48:14Z","impliedProbability":0.28,"volume24hr":0.0,"volume":null,"liquidity":357.536,"spread":0.54,"oneDayPriceChange":-0.22,"oneWeekPriceChange":null},
+{"timestamp":"2026-12-04T18:28:37Z","impliedProbability":0.27,"volume24hr":3.518519,"volume":3.518519,"liquidity":392.9584,"spread":0.52,"oneDayPriceChange":-0.02,"oneWeekPriceChange":null},
+{"timestamp":"2026-12-05T01:17:29Z","impliedProbability":0.315,"volume24hr":105.31096900000001,"volume":105.31096900000001,"liquidity":703.97,"spread":0.43,"oneDayPriceChange":0.025,"oneWeekPriceChange":null},
+{"timestamp":"2026-12-05T09:16:12Z","impliedProbability":1.0,"volume24hr":108.89587500000002,"volume":108.89587500000002,"liquidity":0.0,"spread":0.001,"oneDayPriceChange":0.7195,"oneWeekPriceChange":null}
+  ]
+}

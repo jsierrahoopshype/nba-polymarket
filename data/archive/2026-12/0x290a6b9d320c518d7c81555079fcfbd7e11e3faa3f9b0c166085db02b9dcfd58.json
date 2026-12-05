@@ -1,0 +1,69 @@
+{
+  "conditionId": "0x290a6b9d320c518d7c81555079fcfbd7e11e3faa3f9b0c166085db02b9dcfd58",
+  "slug": "nba-phi-atl-2026-12-04-points-dominick-barlow-9pt5",
+  "question": "Dominick Barlow: Points O/U 9.5",
+  "eventSlug": "nba-phi-atl-2026-12-04",
+  "eventTitle": "76ers vs. Hawks",
+  "eventId": "1471215",
+  "clobTokenIds": [
+    "32861012980424896490215354042321387444725099798381865043019774085039284762203",
+    "74304550590607781609152758198167785831761286311430413117118233857087832636875"
+  ],
+  "outcomes": [
+    "Yes",
+    "No"
+  ],
+  "endDate": "2026-12-05T00:00:00Z",
+  "negRisk": false,
+  "tags": [
+    {
+      "id": "1",
+      "label": "Sports",
+      "slug": "sports",
+      "forceShow": false,
+      "publishedAt": "2023-10-24 22:37:50.296+00",
+      "updatedBy": 15,
+      "createdAt": "2023-10-24T22:37:50.31Z",
+      "updatedAt": "2026-04-17T20:47:16.461062Z",
+      "forceHide": true
+    },
+    {
+      "id": "745",
+      "label": "NBA",
+      "slug": "nba",
+      "forceShow": false,
+      "publishedAt": "2023-12-18 18:24:38.08+00",
+      "createdAt": "2023-12-18T18:24:38.098Z",
+      "updatedAt": "2026-04-17T17:28:34.430568Z"
+    },
+    {
+      "id": "100639",
+      "label": "Games",
+      "slug": "games",
+      "forceShow": false,
+      "createdAt": "2024-09-23T22:41:37.670714Z",
+      "updatedAt": "2026-03-09T22:28:03.358133Z"
+    },
+    {
+      "id": "28",
+      "label": "Basketball",
+      "slug": "basketball",
+      "forceShow": false,
+      "publishedAt": "2023-11-02 21:04:25.152+00",
+      "createdAt": "2023-11-02T21:04:25.158Z",
+      "updatedAt": "2026-04-17T20:16:02.304942Z"
+    }
+  ],
+  "resolved": true,
+  "resolvedAt": "2026-12-05T09:16:12Z",
+  "history": [
+{"timestamp":"2026-12-04T06:00:24Z","impliedProbability":0.255,"volume24hr":null,"volume":null,"liquidity":null,"spread":null,"oneDayPriceChange":null,"oneWeekPriceChange":null},
+{"timestamp":"2026-12-04T07:00:34Z","impliedProbability":0.25,"volume24hr":null,"volume":null,"liquidity":null,"spread":null,"oneDayPriceChange":null,"oneWeekPriceChange":null},
+{"timestamp":"2026-12-04T08:00:12Z","impliedProbability":0.25,"volume24hr":null,"volume":null,"liquidity":null,"spread":null,"oneDayPriceChange":null,"oneWeekPriceChange":null},
+{"timestamp":"2026-12-04T09:00:55Z","impliedProbability":0.25,"volume24hr":null,"volume":null,"liquidity":null,"spread":null,"oneDayPriceChange":null,"oneWeekPriceChange":null},
+{"timestamp":"2026-12-04T09:48:19Z","impliedProbability":0.255,"volume24hr":null,"volume":null,"liquidity":null,"spread":null,"oneDayPriceChange":null,"oneWeekPriceChange":null},
+{"timestamp":"2026-12-04T18:28:37Z","impliedProbability":0.28,"volume24hr":20.826957,"volume":20.826957,"liquidity":862.7632,"spread":0.36,"oneDayPriceChange":null,"oneWeekPriceChange":null},
+{"timestamp":"2026-12-05T01:17:29Z","impliedProbability":0.79,"volume24hr":536.826957,"volume":536.826957,"liquidity":1768.8579,"spread":0.4,"oneDayPriceChange":null,"oneWeekPriceChange":null},
+{"timestamp":"2026-12-05T09:16:12Z","impliedProbability":0.0,"volume24hr":536.826957,"volume":536.826957,"liquidity":0.0,"spread":0.004,"oneDayPriceChange":null,"oneWeekPriceChange":null}
+  ]
+}
