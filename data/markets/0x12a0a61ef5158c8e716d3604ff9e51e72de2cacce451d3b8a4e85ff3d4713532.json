@@ -1,0 +1,63 @@
+{
+  "conditionId": "0x12a0a61ef5158c8e716d3604ff9e51e72de2cacce451d3b8a4e85ff3d4713532",
+  "slug": "nba-lal-okc-2026-12-06-spread-away-8pt5",
+  "question": "Spread: Lakers (-8.5)",
+  "eventSlug": "nba-lal-okc-2026-12-06",
+  "eventTitle": "Lakers vs. Thunder",
+  "eventId": "1472338",
+  "clobTokenIds": [
+    "71025402343076249072556121840440382046444178128704485503170139750547122374862",
+    "1059654393346028657757126745072205809364115468534637754522098540648705438200"
+  ],
+  "outcomes": [
+    "Lakers",
+    "Thunder"
+  ],
+  "endDate": "2026-12-07T00:00:00Z",
+  "negRisk": false,
+  "tags": [
+    {
+      "id": "1",
+      "label": "Sports",
+      "slug": "sports",
+      "forceShow": false,
+      "publishedAt": "2023-10-24 22:37:50.296+00",
+      "updatedBy": 15,
+      "createdAt": "2023-10-24T22:37:50.31Z",
+      "updatedAt": "2026-04-17T20:47:16.461062Z",
+      "forceHide": true
+    },
+    {
+      "id": "745",
+      "label": "NBA",
+      "slug": "nba",
+      "forceShow": false,
+      "publishedAt": "2023-12-18 18:24:38.08+00",
+      "createdAt": "2023-12-18T18:24:38.098Z",
+      "updatedAt": "2026-04-17T17:28:34.430568Z"
+    },
+    {
+      "id": "100639",
+      "label": "Games",
+      "slug": "games",
+      "forceShow": false,
+      "createdAt": "2024-09-23T22:41:37.670714Z",
+      "updatedAt": "2026-03-09T22:28:03.358133Z"
+    },
+    {
+      "id": "28",
+      "label": "Basketball",
+      "slug": "basketball",
+      "forceShow": false,
+      "publishedAt": "2023-11-02 21:04:25.152+00",
+      "createdAt": "2023-11-02T21:04:25.158Z",
+      "updatedAt": "2026-04-17T20:16:02.304942Z"
+    }
+  ],
+  "resolved": false,
+  "resolvedAt": null,
+  "history": [
+{"timestamp":"2026-12-05T01:00:20Z","impliedProbability":0.315,"volume24hr":null,"volume":null,"liquidity":null,"spread":null,"oneDayPriceChange":null,"oneWeekPriceChange":null},
+{"timestamp":"2026-12-05T01:17:29Z","impliedProbability":0.315,"volume24hr":0.0,"volume":null,"liquidity":78.8,"spread":0.61,"oneDayPriceChange":null,"oneWeekPriceChange":null}
+  ]
+}
