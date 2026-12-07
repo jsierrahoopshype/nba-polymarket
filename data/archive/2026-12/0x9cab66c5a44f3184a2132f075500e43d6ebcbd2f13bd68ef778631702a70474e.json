@@ -1,0 +1,64 @@
+{
+  "conditionId": "0x9cab66c5a44f3184a2132f075500e43d6ebcbd2f13bd68ef778631702a70474e",
+  "slug": "nba-mil-uta-2026-12-06-assists-brice-sensabaugh-1pt5",
+  "question": "Brice Sensabaugh: Assists O/U 1.5",
+  "eventSlug": "nba-mil-uta-2026-12-06",
+  "eventTitle": "Bucks vs. Jazz",
+  "eventId": "1472334",
+  "clobTokenIds": [
+    "80871847174167220913214421300360683783875243922941346561633396186584707181791",
+    "31595615861843924762366303273565874643087140907332445509788551595771338837128"
+  ],
+  "outcomes": [
+    "Yes",
+    "No"
+  ],
+  "endDate": "2026-12-06T22:00:00Z",
+  "negRisk": false,
+  "tags": [
+    {
+      "id": "1",
+      "label": "Sports",
+      "slug": "sports",
+      "forceShow": false,
+      "publishedAt": "2023-10-24 22:37:50.296+00",
+      "updatedBy": 15,
+      "createdAt": "2023-10-24T22:37:50.31Z",
+      "updatedAt": "2026-04-17T20:47:16.461062Z",
+      "forceHide": true
+    },
+    {
+      "id": "745",
+      "label": "NBA",
+      "slug": "nba",
+      "forceShow": false,
+      "publishedAt": "2023-12-18 18:24:38.08+00",
+      "createdAt": "2023-12-18T18:24:38.098Z",
+      "updatedAt": "2026-04-17T17:28:34.430568Z"
+    },
+    {
+      "id": "100639",
+      "label": "Games",
+      "slug": "games",
+      "forceShow": false,
+      "createdAt": "2024-09-23T22:41:37.670714Z",
+      "updatedAt": "2026-03-09T22:28:03.358133Z"
+    },
+    {
+      "id": "28",
+      "label": "Basketball",
+      "slug": "basketball",
+      "forceShow": false,
+      "publishedAt": "2023-11-02 21:04:25.152+00",
+      "createdAt": "2023-11-02T21:04:25.158Z",
+      "updatedAt": "2026-04-17T20:16:02.304942Z"
+    }
+  ],
+  "resolved": true,
+  "resolvedAt": "2026-12-07T04:21:26Z",
+  "history": [
+{"timestamp":"2026-12-06T07:51:55Z","impliedProbability":0.36,"volume24hr":0.0,"volume":null,"liquidity":130.06,"spread":0.72,"oneDayPriceChange":null,"oneWeekPriceChange":null},
+{"timestamp":"2026-12-06T23:11:44Z","impliedProbability":0.435,"volume24hr":0.0,"volume":null,"liquidity":12.43,"spread":0.55,"oneDayPriceChange":null,"oneWeekPriceChange":null},
+{"timestamp":"2026-12-07T04:21:26Z","impliedProbability":0.0,"volume24hr":0.0,"volume":null,"liquidity":0.0,"spread":0.001,"oneDayPriceChange":null,"oneWeekPriceChange":null}
+  ]
+}

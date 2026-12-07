@@ -1,0 +1,65 @@
+{
+  "conditionId": "0x17895be91a2c6a49373165167a350f027d077c1fee53f1fa095414dfa7b7b54c",
+  "slug": "nba-lac-min-2026-12-06-assists-brook-lopez-1pt5",
+  "question": "Brook Lopez: Assists O/U 1.5",
+  "eventSlug": "nba-lac-min-2026-12-06",
+  "eventTitle": "Clippers vs. Timberwolves",
+  "eventId": "1472337",
+  "clobTokenIds": [
+    "35133748530243207702611445756906423780568987618831813293416905723489464954159",
+    "84478100912711341849313393524513056177801873623658675671944907578059370933055"
+  ],
+  "outcomes": [
+    "Yes",
+    "No"
+  ],
+  "endDate": "2026-12-07T00:00:00Z",
+  "negRisk": false,
+  "tags": [
+    {
+      "id": "1",
+      "label": "Sports",
+      "slug": "sports",
+      "forceShow": false,
+      "publishedAt": "2023-10-24 22:37:50.296+00",
+      "updatedBy": 15,
+      "createdAt": "2023-10-24T22:37:50.31Z",
+      "updatedAt": "2026-04-17T20:47:16.461062Z",
+      "forceHide": true
+    },
+    {
+      "id": "745",
+      "label": "NBA",
+      "slug": "nba",
+      "forceShow": false,
+      "publishedAt": "2023-12-18 18:24:38.08+00",
+      "createdAt": "2023-12-18T18:24:38.098Z",
+      "updatedAt": "2026-04-17T17:28:34.430568Z"
+    },
+    {
+      "id": "100639",
+      "label": "Games",
+      "slug": "games",
+      "forceShow": false,
+      "createdAt": "2024-09-23T22:41:37.670714Z",
+      "updatedAt": "2026-03-09T22:28:03.358133Z"
+    },
+    {
+      "id": "28",
+      "label": "Basketball",
+      "slug": "basketball",
+      "forceShow": false,
+      "publishedAt": "2023-11-02 21:04:25.152+00",
+      "createdAt": "2023-11-02T21:04:25.158Z",
+      "updatedAt": "2026-04-17T20:16:02.304942Z"
+    }
+  ],
+  "resolved": true,
+  "resolvedAt": "2026-12-07T04:21:26Z",
+  "history": [
+{"timestamp":"2026-12-06T00:17:14Z","impliedProbability":0.26,"volume24hr":0.0,"volume":null,"liquidity":44.9856,"spread":0.52,"oneDayPriceChange":null,"oneWeekPriceChange":null},
+{"timestamp":"2026-12-06T07:51:55Z","impliedProbability":0.305,"volume24hr":0.0,"volume":null,"liquidity":1287.371,"spread":0.41,"oneDayPriceChange":null,"oneWeekPriceChange":null},
+{"timestamp":"2026-12-06T23:11:44Z","impliedProbability":0.29,"volume24hr":61.632654,"volume":61.632654,"liquidity":1010.3984,"spread":0.36,"oneDayPriceChange":null,"oneWeekPriceChange":null},
+{"timestamp":"2026-12-07T04:21:26Z","impliedProbability":1.0,"volume24hr":322.948434,"volume":322.948434,"liquidity":null,"spread":0.01,"oneDayPriceChange":0.74,"oneWeekPriceChange":null}
+  ]
+}

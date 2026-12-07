@@ -1,0 +1,68 @@
+{
+  "conditionId": "0xd29cc4e4ccc897ab7a40c755ca908ee94c3db85e28a1216cefe8b857e980367d",
+  "slug": "nba-lal-okc-2026-12-06-total-221pt5",
+  "question": "Lakers vs. Thunder: O/U 221.5",
+  "eventSlug": "nba-lal-okc-2026-12-06",
+  "eventTitle": "Lakers vs. Thunder",
+  "eventId": "1472338",
+  "clobTokenIds": [
+    "46306158643793978906742212115885411200427296519904258781771257337225971312546",
+    "64703281599885915378052054911593705866218866974519651404423731614855455353130"
+  ],
+  "outcomes": [
+    "Over",
+    "Under"
+  ],
+  "endDate": "2026-12-07T00:00:00Z",
+  "negRisk": false,
+  "tags": [
+    {
+      "id": "1",
+      "label": "Sports",
+      "slug": "sports",
+      "forceShow": false,
+      "publishedAt": "2023-10-24 22:37:50.296+00",
+      "updatedBy": 15,
+      "createdAt": "2023-10-24T22:37:50.31Z",
+      "updatedAt": "2026-04-17T20:47:16.461062Z",
+      "forceHide": true
+    },
+    {
+      "id": "745",
+      "label": "NBA",
+      "slug": "nba",
+      "forceShow": false,
+      "publishedAt": "2023-12-18 18:24:38.08+00",
+      "createdAt": "2023-12-18T18:24:38.098Z",
+      "updatedAt": "2026-04-17T17:28:34.430568Z"
+    },
+    {
+      "id": "100639",
+      "label": "Games",
+      "slug": "games",
+      "forceShow": false,
+      "createdAt": "2024-09-23T22:41:37.670714Z",
+      "updatedAt": "2026-03-09T22:28:03.358133Z"
+    },
+    {
+      "id": "28",
+      "label": "Basketball",
+      "slug": "basketball",
+      "forceShow": false,
+      "publishedAt": "2023-11-02 21:04:25.152+00",
+      "createdAt": "2023-11-02T21:04:25.158Z",
+      "updatedAt": "2026-04-17T20:16:02.304942Z"
+    }
+  ],
+  "resolved": true,
+  "resolvedAt": "2026-12-07T04:21:26Z",
+  "history": [
+{"timestamp":"2026-12-05T01:17:29Z","impliedProbability":0.555,"volume24hr":0.0,"volume":null,"liquidity":2183.31,"spread":0.09,"oneDayPriceChange":null,"oneWeekPriceChange":null},
+{"timestamp":"2026-12-05T09:16:12Z","impliedProbability":0.555,"volume24hr":0.0,"volume":null,"liquidity":8844.268,"spread":0.07,"oneDayPriceChange":null,"oneWeekPriceChange":null},
+{"timestamp":"2026-12-05T18:12:14Z","impliedProbability":0.55,"volume24hr":0.0,"volume":null,"liquidity":20717.4517,"spread":0.08,"oneDayPriceChange":null,"oneWeekPriceChange":null},
+{"timestamp":"2026-12-06T00:17:14Z","impliedProbability":0.57,"volume24hr":0.0,"volume":null,"liquidity":22543.4376,"spread":0.04,"oneDayPriceChange":0.015,"oneWeekPriceChange":null},
+{"timestamp":"2026-12-06T07:51:55Z","impliedProbability":0.57,"volume24hr":598.511579,"volume":598.511579,"liquidity":24980.6156,"spread":0.02,"oneDayPriceChange":0.015,"oneWeekPriceChange":null},
+{"timestamp":"2026-12-06T23:11:44Z","impliedProbability":0.535,"volume24hr":3578.100673,"volume":3578.100673,"liquidity":94557.6576,"spread":0.01,"oneDayPriceChange":-0.03,"oneWeekPriceChange":null},
+{"timestamp":"2026-12-07T04:21:26Z","impliedProbability":1.0,"volume24hr":16378.427896000001,"volume":16976.939475,"liquidity":null,"spread":0.001,"oneDayPriceChange":0.4295,"oneWeekPriceChange":null}
+  ]
+}

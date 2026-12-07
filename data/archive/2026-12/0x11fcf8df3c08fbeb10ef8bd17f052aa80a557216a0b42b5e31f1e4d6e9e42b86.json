@@ -1,0 +1,65 @@
+{
+  "conditionId": "0x11fcf8df3c08fbeb10ef8bd17f052aa80a557216a0b42b5e31f1e4d6e9e42b86",
+  "slug": "nba-lac-min-2026-12-06-threes-darius-garland-2pt5",
+  "question": "Darius Garland: 3-Pointers Made O/U 2.5",
+  "eventSlug": "nba-lac-min-2026-12-06",
+  "eventTitle": "Clippers vs. Timberwolves",
+  "eventId": "1472337",
+  "clobTokenIds": [
+    "111217917277931224159048467792356620344476179278784398465347336520811564091951",
+    "57747385788325424306058035916694917757568821998876319480147874935191747772621"
+  ],
+  "outcomes": [
+    "Yes",
+    "No"
+  ],
+  "endDate": "2026-12-07T00:00:00Z",
+  "negRisk": false,
+  "tags": [
+    {
+      "id": "1",
+      "label": "Sports",
+      "slug": "sports",
+      "forceShow": false,
+      "publishedAt": "2023-10-24 22:37:50.296+00",
+      "updatedBy": 15,
+      "createdAt": "2023-10-24T22:37:50.31Z",
+      "updatedAt": "2026-04-17T20:47:16.461062Z",
+      "forceHide": true
+    },
+    {
+      "id": "745",
+      "label": "NBA",
+      "slug": "nba",
+      "forceShow": false,
+      "publishedAt": "2023-12-18 18:24:38.08+00",
+      "createdAt": "2023-12-18T18:24:38.098Z",
+      "updatedAt": "2026-04-17T17:28:34.430568Z"
+    },
+    {
+      "id": "100639",
+      "label": "Games",
+      "slug": "games",
+      "forceShow": false,
+      "createdAt": "2024-09-23T22:41:37.670714Z",
+      "updatedAt": "2026-03-09T22:28:03.358133Z"
+    },
+    {
+      "id": "28",
+      "label": "Basketball",
+      "slug": "basketball",
+      "forceShow": false,
+      "publishedAt": "2023-11-02 21:04:25.152+00",
+      "createdAt": "2023-11-02T21:04:25.158Z",
+      "updatedAt": "2026-04-17T20:16:02.304942Z"
+    }
+  ],
+  "resolved": true,
+  "resolvedAt": "2026-12-07T04:21:26Z",
+  "history": [
+{"timestamp":"2026-12-06T00:17:14Z","impliedProbability":0.255,"volume24hr":0.0,"volume":null,"liquidity":74.9896,"spread":0.51,"oneDayPriceChange":null,"oneWeekPriceChange":null},
+{"timestamp":"2026-12-06T07:51:55Z","impliedProbability":0.235,"volume24hr":0.0,"volume":null,"liquidity":515.6468,"spread":0.47,"oneDayPriceChange":null,"oneWeekPriceChange":null},
+{"timestamp":"2026-12-06T23:11:44Z","impliedProbability":0.22,"volume24hr":0.0,"volume":null,"liquidity":1468.6628,"spread":0.44,"oneDayPriceChange":null,"oneWeekPriceChange":null},
+{"timestamp":"2026-12-07T04:21:26Z","impliedProbability":0.0,"volume24hr":0.0,"volume":null,"liquidity":0.0,"spread":0.001,"oneDayPriceChange":-0.2445,"oneWeekPriceChange":null}
+  ]
+}

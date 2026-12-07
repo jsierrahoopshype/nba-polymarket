@@ -1,0 +1,63 @@
+{
+  "conditionId": "0x07798f8fed187b7fb36d62e68597787f4acf89cc9db977e5213dc25dd1fe1974",
+  "slug": "nba-mia-ind-2026-12-07-assists-tyrese-haliburton-7pt5",
+  "question": "Tyrese Haliburton: Assists O/U 7.5",
+  "eventSlug": "nba-mia-ind-2026-12-07",
+  "eventTitle": "Heat vs. Pacers",
+  "eventId": "1472340",
+  "clobTokenIds": [
+    "78573486139774537026005285484976093411170564613894946981831523236339989094319",
+    "57795847573134359986035623738297526118483802540316559213349678645630104689887"
+  ],
+  "outcomes": [
+    "Yes",
+    "No"
+  ],
+  "endDate": "2026-12-08T00:00:00Z",
+  "negRisk": false,
+  "tags": [
+    {
+      "id": "1",
+      "label": "Sports",
+      "slug": "sports",
+      "forceShow": false,
+      "publishedAt": "2023-10-24 22:37:50.296+00",
+      "updatedBy": 15,
+      "createdAt": "2023-10-24T22:37:50.31Z",
+      "updatedAt": "2026-04-17T20:47:16.461062Z",
+      "forceHide": true
+    },
+    {
+      "id": "745",
+      "label": "NBA",
+      "slug": "nba",
+      "forceShow": false,
+      "publishedAt": "2023-12-18 18:24:38.08+00",
+      "createdAt": "2023-12-18T18:24:38.098Z",
+      "updatedAt": "2026-04-17T17:28:34.430568Z"
+    },
+    {
+      "id": "100639",
+      "label": "Games",
+      "slug": "games",
+      "forceShow": false,
+      "createdAt": "2024-09-23T22:41:37.670714Z",
+      "updatedAt": "2026-03-09T22:28:03.358133Z"
+    },
+    {
+      "id": "28",
+      "label": "Basketball",
+      "slug": "basketball",
+      "forceShow": false,
+      "publishedAt": "2023-11-02 21:04:25.152+00",
+      "createdAt": "2023-11-02T21:04:25.158Z",
+      "updatedAt": "2026-04-17T20:16:02.304942Z"
+    }
+  ],
+  "resolved": false,
+  "resolvedAt": null,
+  "history": [
+{"timestamp":"2026-12-07T04:00:25Z","impliedProbability":0.24,"volume24hr":null,"volume":null,"liquidity":null,"spread":null,"oneDayPriceChange":null,"oneWeekPriceChange":null},
+{"timestamp":"2026-12-07T04:21:26Z","impliedProbability":0.24,"volume24hr":0.0,"volume":null,"liquidity":131.255,"spread":0.46,"oneDayPriceChange":null,"oneWeekPriceChange":null}
+  ]
+}
