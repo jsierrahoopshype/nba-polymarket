@@ -1,0 +1,65 @@
+{
+  "conditionId": "0x03e716372ebee4f583b1e56d5c8ce5a0dc94fe1ebaa1de4705ca774330e1c4fd",
+  "slug": "nba-gsw-nop-2026-12-07-threes-jeremiah-fears-2pt5",
+  "question": "Jeremiah Fears: 3-Pointers Made O/U 2.5",
+  "eventSlug": "nba-gsw-nop-2026-12-07",
+  "eventTitle": "Warriors vs. Pelicans",
+  "eventId": "1472343",
+  "clobTokenIds": [
+    "22661427401443183882214459181061012025142050938966391007681332273858374461869",
+    "26875561470594652520658217077291639838280502538474852602583020173803010633481"
+  ],
+  "outcomes": [
+    "Yes",
+    "No"
+  ],
+  "endDate": "2026-12-08T01:00:00Z",
+  "negRisk": false,
+  "tags": [
+    {
+      "id": "1",
+      "label": "Sports",
+      "slug": "sports",
+      "forceShow": false,
+      "publishedAt": "2023-10-24 22:37:50.296+00",
+      "updatedBy": 15,
+      "createdAt": "2023-10-24T22:37:50.31Z",
+      "updatedAt": "2026-04-17T20:47:16.461062Z",
+      "forceHide": true
+    },
+    {
+      "id": "745",
+      "label": "NBA",
+      "slug": "nba",
+      "forceShow": false,
+      "publishedAt": "2023-12-18 18:24:38.08+00",
+      "createdAt": "2023-12-18T18:24:38.098Z",
+      "updatedAt": "2026-04-17T17:28:34.430568Z"
+    },
+    {
+      "id": "100639",
+      "label": "Games",
+      "slug": "games",
+      "forceShow": false,
+      "createdAt": "2024-09-23T22:41:37.670714Z",
+      "updatedAt": "2026-03-09T22:28:03.358133Z"
+    },
+    {
+      "id": "28",
+      "label": "Basketball",
+      "slug": "basketball",
+      "forceShow": false,
+      "publishedAt": "2023-11-02 21:04:25.152+00",
+      "createdAt": "2023-11-02T21:04:25.158Z",
+      "updatedAt": "2026-04-17T20:16:02.304942Z"
+    }
+  ],
+  "resolved": true,
+  "resolvedAt": "2026-12-08T05:00:08Z",
+  "history": [
+{"timestamp":"2026-12-07T03:00:19Z","impliedProbability":0.115,"volume24hr":null,"volume":null,"liquidity":null,"spread":null,"oneDayPriceChange":null,"oneWeekPriceChange":null},
+{"timestamp":"2026-12-07T04:22:11Z","impliedProbability":0.115,"volume24hr":null,"volume":null,"liquidity":null,"spread":null,"oneDayPriceChange":null,"oneWeekPriceChange":null},
+{"timestamp":"2026-12-07T16:02:29Z","impliedProbability":0.11,"volume24hr":0.0,"volume":null,"liquidity":865.0236,"spread":0.22,"oneDayPriceChange":null,"oneWeekPriceChange":null},
+{"timestamp":"2026-12-08T05:00:08Z","impliedProbability":0.0,"volume24hr":0.0,"volume":null,"liquidity":0.0,"spread":0.001,"oneDayPriceChange":-0.1145,"oneWeekPriceChange":null}
+  ]
+}
