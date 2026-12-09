@@ -1,0 +1,69 @@
+{
+  "conditionId": "0x01cdf155e6db2a3b2814f2094c1bc6d72e000000000000000000000000000000",
+  "slug": "nba-sas-mem-2026-12-08-total-232pt5",
+  "question": "Spurs vs. Grizzlies: O/U 232.5",
+  "eventSlug": "nba-sas-mem-2026-12-08",
+  "eventTitle": "Spurs vs. Grizzlies",
+  "eventId": "1515630",
+  "clobTokenIds": [
+    "816182133639864730626208029554149984963231569133838435161882322255394897920",
+    "816182133639864730626208029554149984963231569133838435161882322255394897921"
+  ],
+  "outcomes": [
+    "Over",
+    "Under"
+  ],
+  "endDate": "2026-12-09T02:30:00Z",
+  "negRisk": false,
+  "tags": [
+    {
+      "id": "1",
+      "label": "Sports",
+      "slug": "sports",
+      "forceShow": false,
+      "publishedAt": "2023-10-24 22:37:50.296+00",
+      "updatedBy": 15,
+      "createdAt": "2023-10-24T22:37:50.31Z",
+      "updatedAt": "2026-04-17T20:47:16.461062Z",
+      "forceHide": true
+    },
+    {
+      "id": "745",
+      "label": "NBA",
+      "slug": "nba",
+      "forceShow": false,
+      "publishedAt": "2023-12-18 18:24:38.08+00",
+      "createdAt": "2023-12-18T18:24:38.098Z",
+      "updatedAt": "2026-04-17T17:28:34.430568Z"
+    },
+    {
+      "id": "100639",
+      "label": "Games",
+      "slug": "games",
+      "forceShow": false,
+      "createdAt": "2024-09-23T22:41:37.670714Z",
+      "updatedAt": "2026-03-09T22:28:03.358133Z"
+    },
+    {
+      "id": "28",
+      "label": "Basketball",
+      "slug": "basketball",
+      "forceShow": false,
+      "publishedAt": "2023-11-02 21:04:25.152+00",
+      "createdAt": "2023-11-02T21:04:25.158Z",
+      "updatedAt": "2026-04-17T20:16:02.304942Z"
+    }
+  ],
+  "resolved": true,
+  "resolvedAt": "2026-12-09T14:51:58Z",
+  "history": [
+{"timestamp":"2026-12-06T07:52:15Z","impliedProbability":0.5,"volume24hr":null,"volume":null,"liquidity":null,"spread":null,"oneDayPriceChange":null,"oneWeekPriceChange":null},
+{"timestamp":"2026-12-06T23:11:44Z","impliedProbability":0.23,"volume24hr":7.14,"volume":7.14,"liquidity":2692.7319,"spread":0.1,"oneDayPriceChange":null,"oneWeekPriceChange":null},
+{"timestamp":"2026-12-07T04:21:26Z","impliedProbability":0.235,"volume24hr":7.14,"volume":7.14,"liquidity":5427.2973,"spread":0.09,"oneDayPriceChange":null,"oneWeekPriceChange":null},
+{"timestamp":"2026-12-07T16:02:29Z","impliedProbability":0.23,"volume24hr":7.14,"volume":7.14,"liquidity":3103.3274,"spread":0.08,"oneDayPriceChange":null,"oneWeekPriceChange":null},
+{"timestamp":"2026-12-08T05:00:08Z","impliedProbability":0.215,"volume24hr":5.17,"volume":12.309999999999999,"liquidity":5089.8797,"spread":0.05,"oneDayPriceChange":-0.015,"oneWeekPriceChange":null},
+{"timestamp":"2026-12-08T16:33:58Z","impliedProbability":0.21,"volume24hr":5.17,"volume":12.309999999999999,"liquidity":4704.4042,"spread":0.02,"oneDayPriceChange":-0.03,"oneWeekPriceChange":null},
+{"timestamp":"2026-12-09T02:08:30Z","impliedProbability":0.2,"volume24hr":916.8875,"volume":929.1974999999999,"liquidity":17315.6137,"spread":0.02,"oneDayPriceChange":-0.02,"oneWeekPriceChange":null},
+{"timestamp":"2026-12-09T14:51:58Z","impliedProbability":0.0,"volume24hr":1334.959441,"volume":1347.2694410000001,"liquidity":null,"spread":0.001,"oneDayPriceChange":-0.2295,"oneWeekPriceChange":null}
+  ]
+}
