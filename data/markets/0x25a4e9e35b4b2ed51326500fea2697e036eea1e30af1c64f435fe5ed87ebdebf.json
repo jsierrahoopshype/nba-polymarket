@@ -1,0 +1,63 @@
+{
+  "conditionId": "0x25a4e9e35b4b2ed51326500fea2697e036eea1e30af1c64f435fe5ed87ebdebf",
+  "slug": "nba-nyk-cha-2026-12-10-points-jalen-brunson-27pt5",
+  "question": "Jalen Brunson: Points O/U 27.5",
+  "eventSlug": "nba-nyk-cha-2026-12-10",
+  "eventTitle": "Knicks vs. Hornets",
+  "eventId": "1472344",
+  "clobTokenIds": [
+    "107609032818702756962607649249616883891562395364276431295845700002122420357618",
+    "27740762548627227349645818328918652440221973843061256683286597673435135779037"
+  ],
+  "outcomes": [
+    "Yes",
+    "No"
+  ],
+  "endDate": "2026-12-11T00:00:00Z",
+  "negRisk": false,
+  "tags": [
+    {
+      "id": "1",
+      "label": "Sports",
+      "slug": "sports",
+      "forceShow": false,
+      "publishedAt": "2023-10-24 22:37:50.296+00",
+      "updatedBy": 15,
+      "createdAt": "2023-10-24T22:37:50.31Z",
+      "updatedAt": "2026-04-17T20:47:16.461062Z",
+      "forceHide": true
+    },
+    {
+      "id": "745",
+      "label": "NBA",
+      "slug": "nba",
+      "forceShow": false,
+      "publishedAt": "2023-12-18 18:24:38.08+00",
+      "createdAt": "2023-12-18T18:24:38.098Z",
+      "updatedAt": "2026-04-17T17:28:34.430568Z"
+    },
+    {
+      "id": "100639",
+      "label": "Games",
+      "slug": "games",
+      "forceShow": false,
+      "createdAt": "2024-09-23T22:41:37.670714Z",
+      "updatedAt": "2026-03-09T22:28:03.358133Z"
+    },
+    {
+      "id": "28",
+      "label": "Basketball",
+      "slug": "basketball",
+      "forceShow": false,
+      "publishedAt": "2023-11-02 21:04:25.152+00",
+      "createdAt": "2023-11-02T21:04:25.158Z",
+      "updatedAt": "2026-04-17T20:16:02.304942Z"
+    }
+  ],
+  "resolved": false,
+  "resolvedAt": null,
+  "history": [
+{"timestamp":"2026-12-10T05:00:07Z","impliedProbability":0.27,"volume24hr":null,"volume":null,"liquidity":null,"spread":null,"oneDayPriceChange":null,"oneWeekPriceChange":null},
+{"timestamp":"2026-12-10T05:36:27Z","impliedProbability":0.26,"volume24hr":0.0,"volume":null,"liquidity":167.1872,"spread":0.5,"oneDayPriceChange":null,"oneWeekPriceChange":null}
+  ]
+}
