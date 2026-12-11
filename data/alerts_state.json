@@ -4,7 +4,6 @@
   "digest_sent_for": "2026-06-29",
   "digest3": {
     "sent": [
-      "2026-12-07-afternoon",
       "2026-12-07-night",
       "2026-12-08-morning",
       "2026-12-08-afternoon",
@@ -12,9 +11,10 @@
       "2026-12-09-afternoon",
       "2026-12-09-night",
       "2026-12-10-morning",
-      "2026-12-10-afternoon"
+      "2026-12-10-afternoon",
+      "2026-12-11-morning"
     ],
-    "last_slot": "2026-12-10T20:39:19.505695+00:00",
+    "last_slot": "2026-12-11T06:29:10.572360+00:00",
     "last_warn": null
   },
   "last_alert": {
@@ -25,10 +25,6 @@
     "0xfa328376531ba2a6d6be96db6d08737bf23871b8c213b7123ad0faad2f88dbb9": {
       "ts": "2026-12-10T04:00:08Z",
       "p": 0.0955
-    },
-    "0xf062c34322fd3ff98b9eb32a5d6cc3ce687d61a332b7093dc7c3df3239848392": {
-      "ts": "2026-12-08T23:59:18Z",
-      "p": 0.5105
     },
     "0x27367dab90843791ebe95489cc0c6aaa9e7401a6eabbcafe9210fa598184b1b5": {
       "ts": "2026-12-09T18:44:32Z",
