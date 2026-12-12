@@ -1,12 +1,6 @@
 {
   "history": [
     {
-      "date": "2026-11-10",
-      "checked": 98,
-      "broken": 0,
-      "rate": 0.0
-    },
-    {
       "date": "2026-11-11",
       "checked": 98,
       "broken": 0,
@@ -179,23 +173,20 @@
       "checked": 107,
       "broken": 1,
       "rate": 0.0093
+    },
+    {
+      "date": "2026-12-12",
+      "checked": 108,
+      "broken": 0,
+      "rate": 0.0
     }
   ],
   "lastWeeklyPost": "2026-W50",
-  "lastRun": "2026-12-11T01:22:16Z",
-  "checked": 107,
-  "ok": 106,
-  "broken": 1,
+  "lastRun": "2026-12-12T01:21:29Z",
+  "checked": 108,
+  "ok": 108,
+  "broken": 0,
   "errors": 0,
-  "rate": 0.0093,
-  "brokenMarkets": [
-    {
-      "question": "Will Milwaukee Bucks win the 2027 NBA Finals?",
-      "slug": "will-milwaukee-bucks-win-the-2027-nba-finals",
-      "eventSlug": "nba-2027-champion",
-      "hoopsmatic_url": "https://hoopsmatic.com/polymarket/market/will-milwaukee-bucks-win-the-2027-nba-finals/",
-      "status": 502,
-      "ourPageUp": true
-    }
-  ]
+  "rate": 0.0,
+  "brokenMarkets": []
 }
