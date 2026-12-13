@@ -1,12 +1,6 @@
 {
   "history": [
     {
-      "date": "2026-11-12",
-      "checked": 98,
-      "broken": 0,
-      "rate": 0.0
-    },
-    {
       "date": "2026-11-13",
       "checked": 99,
       "broken": 0,
@@ -179,14 +173,37 @@
       "checked": 108,
       "broken": 0,
       "rate": 0.0
+    },
+    {
+      "date": "2026-12-14",
+      "checked": 108,
+      "broken": 2,
+      "rate": 0.0185
     }
   ],
-  "lastWeeklyPost": "2026-W50",
-  "lastRun": "2026-12-12T23:56:27Z",
+  "lastWeeklyPost": "2026-W51",
+  "lastRun": "2026-12-13T23:39:57Z",
   "checked": 108,
-  "ok": 108,
-  "broken": 0,
+  "ok": 106,
+  "broken": 2,
   "errors": 0,
-  "rate": 0.0,
-  "brokenMarkets": []
+  "rate": 0.0185,
+  "brokenMarkets": [
+    {
+      "question": "Will the Washington Wizards be the 2027 NBA Eastern Conference Champion?",
+      "slug": "will-the-washington-wizards-be-the-2027-nba-eastern-conference-champion-20260624155839418",
+      "eventSlug": "nba-2027-eastern-conference-champion-20260624155838911",
+      "hoopsmatic_url": "https://hoopsmatic.com/polymarket/market/will-the-washington-wizards-be-the-2027-nba-eastern-conference-champion/",
+      "status": 502,
+      "ourPageUp": true
+    },
+    {
+      "question": "Will the Milwaukee Bucks be the 2027 NBA Eastern Conference Champion?",
+      "slug": "will-the-milwaukee-bucks-be-the-2027-nba-eastern-conference-champion-20260624155839413",
+      "eventSlug": "nba-2027-eastern-conference-champion-20260624155838911",
+      "hoopsmatic_url": "https://hoopsmatic.com/polymarket/market/will-the-milwaukee-bucks-be-the-2027-nba-eastern-conference-champion/",
+      "status": 502,
+      "ourPageUp": true
+    }
+  ]
 }
