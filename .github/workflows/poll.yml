@@ -27,6 +27,10 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
+        with:
+          # Without this, a poll that waited behind another one starts from the
+          # commit it was queued on, and its push is rejected (Dec 22, 2026).
+          ref: main
 
       - name: Set up Python
         uses: actions/setup-python@v5
