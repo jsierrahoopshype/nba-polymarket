@@ -67,6 +67,15 @@ SWEEP_MAX_EVENTS = 50
 # work against a broken feed, so we skip the sweep entirely that cycle.
 SWEEP_MIN_FEED_FRACTION = 0.10
 
+# Backfill time budget. Every market seen for the first time costs one extra
+# request (its past prices). After a gap there can be thousands of them, and one
+# long pass used to hit the job's 15-minute limit, which threw away the whole
+# run, so the next run had even more to do (Dec 11-22, 2026: no poll finished).
+# Once this many seconds have gone into backfills, a new market is saved right
+# away with today's reading and flagged "backfillPending"; later runs fetch its
+# past prices with whatever budget they have left.
+BACKFILL_BUDGET_SECONDS = 240
+
 HEADERS = {
     "User-Agent": (
         "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
@@ -269,6 +278,28 @@ def backfill_history(clob_token_ids):
     return snapshots
 
 
+class BackfillBudget:
+    """Counts the time spent on price-history requests in this run."""
+
+    def __init__(self, seconds=None, clock=time.monotonic):
+        self.left = BACKFILL_BUDGET_SECONDS if seconds is None else seconds
+        self.clock = clock
+        self.done = 0
+        self.deferred = 0
+
+    def fetch(self, clob_token_ids):
+        """Past snapshots, or None when the budget is used up (try next run)."""
+        if self.left <= 0:
+            self.deferred += 1
+            return None
+        start = self.clock()
+        try:
+            return backfill_history(clob_token_ids)
+        finally:
+            self.left -= self.clock() - start
+            self.done += 1
+
+
 # --- History compaction ------------------------------------------------------
 
 def tier_granularity(age_seconds):
@@ -375,11 +406,12 @@ def build_snapshot(market, now):
 
 # --- Per-market processing ---------------------------------------------------
 
-def process_market(event, market, now):
+def process_market(event, market, now, budget=None):
     """
     Snapshot a single child market, append to its history, compact, and
     freeze it into the archive if it has just resolved.
     """
+    budget = budget or BackfillBudget()
     condition_id = market.get("conditionId")
     if not condition_id:
         return
@@ -397,13 +429,24 @@ def process_market(event, market, now):
         record["resolved"] = False
         record["resolvedAt"] = None
         # Try to seed some past history the first time we see this market.
-        record["history"] = backfill_history(record["clobTokenIds"])
+        past = budget.fetch(record["clobTokenIds"])
+        record["history"] = past or []
+        if past is None:
+            record["backfillPending"] = True
     else:
         record = json.loads(live_path.read_text(encoding="utf-8"))
         record.setdefault("history", [])
         record.setdefault("resolved", False)
         record.setdefault("resolvedAt", None)
         record.setdefault("negRisk", None)
+        if record.get("backfillPending"):
+            past = budget.fetch(record.get("clobTokenIds"))
+            if past is not None:
+                # Only points older than our own first reading: ours carry
+                # volume and liquidity, the backfilled ones don't.
+                first = min((s["timestamp"] for s in record["history"]), default=iso(now))
+                record["history"] = [s for s in past if s["timestamp"] < first] + record["history"]
+                del record["backfillPending"]
 
     # Keep negRisk fresh from the parent event. This also backfills files that
     # were created before we started capturing the flag.
@@ -429,7 +472,7 @@ def process_market(event, market, now):
 
 # --- Sweep for stale markets -------------------------------------------------
 
-def sweep_stale_markets(seen_ids, now):
+def sweep_stale_markets(seen_ids, now, budget=None):
     """
     Re-check live market files that fell out of the active-events feed.
 
@@ -506,7 +549,7 @@ def sweep_stale_markets(seen_ids, now):
         for event in fetch_event_by_slug(slug):
             for market in event.get("markets") or []:
                 if market.get("conditionId") in wanted:
-                    process_market(event, market, now)
+                    process_market(event, market, now, budget)
                     swept += 1
     return swept
 
@@ -515,7 +558,9 @@ def sweep_stale_markets(seen_ids, now):
 
 def main():
     now = datetime.now(timezone.utc)
+    budget = BackfillBudget()
     events = fetch_nba_events()
+    print(f"Feed: {len(events)} active NBA events", flush=True)
 
     seen_ids = set()
     market_count = 0
@@ -524,10 +569,15 @@ def main():
             condition_id = market.get("conditionId")
             if condition_id:
                 seen_ids.add(condition_id)
-            process_market(event, market, now)
+            process_market(event, market, now, budget)
             market_count += 1
 
-    swept = sweep_stale_markets(seen_ids, now)
+    print(
+        f"Backfills: {budget.done} fetched, {budget.deferred} left for later runs",
+        flush=True,
+    )
+
+    swept = sweep_stale_markets(seen_ids, now, budget)
 
     print(
         f"Polled {len(events)} NBA events / {market_count} markets, "
