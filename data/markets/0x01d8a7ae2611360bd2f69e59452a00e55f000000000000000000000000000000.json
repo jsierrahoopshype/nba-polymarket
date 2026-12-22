@@ -1,0 +1,63 @@
+{
+  "conditionId": "0x01d8a7ae2611360bd2f69e59452a00e55f000000000000000000000000000000",
+  "slug": "nba-orl-det-2027-01-01",
+  "question": "Magic vs. Pistons",
+  "eventSlug": "nba-orl-det-2027-01-01",
+  "eventTitle": "Magic vs. Pistons",
+  "eventId": "1583728",
+  "clobTokenIds": [
+    "835109101254978838576245973105623443917906910593876402981133101088622247936",
+    "835109101254978838576245973105623443917906910593876402981133101088622247937"
+  ],
+  "outcomes": [
+    "Magic",
+    "Pistons"
+  ],
+  "endDate": "2027-01-02T00:30:00Z",
+  "negRisk": false,
+  "tags": [
+    {
+      "id": "1",
+      "label": "Sports",
+      "slug": "sports",
+      "forceShow": false,
+      "publishedAt": "2023-10-24 22:37:50.296+00",
+      "updatedBy": 15,
+      "createdAt": "2023-10-24T22:37:50.31Z",
+      "updatedAt": "2026-04-17T20:47:16.461062Z",
+      "forceHide": true
+    },
+    {
+      "id": "745",
+      "label": "NBA",
+      "slug": "nba",
+      "forceShow": false,
+      "publishedAt": "2023-12-18 18:24:38.08+00",
+      "createdAt": "2023-12-18T18:24:38.098Z",
+      "updatedAt": "2026-04-17T17:28:34.430568Z"
+    },
+    {
+      "id": "100639",
+      "label": "Games",
+      "slug": "games",
+      "forceShow": false,
+      "createdAt": "2024-09-23T22:41:37.670714Z",
+      "updatedAt": "2026-03-09T22:28:03.358133Z"
+    },
+    {
+      "id": "28",
+      "label": "Basketball",
+      "slug": "basketball",
+      "forceShow": false,
+      "publishedAt": "2023-11-02 21:04:25.152+00",
+      "createdAt": "2023-11-02T21:04:25.158Z",
+      "updatedAt": "2026-04-17T20:16:02.304942Z"
+    }
+  ],
+  "resolved": false,
+  "resolvedAt": null,
+  "backfillPending": true,
+  "history": [
+{"timestamp":"2026-12-22T08:23:33Z","impliedProbability":0.395,"volume24hr":0.0,"volume":null,"liquidity":281.187,"spread":0.31,"oneDayPriceChange":0.02,"oneWeekPriceChange":null}
+  ]
+}

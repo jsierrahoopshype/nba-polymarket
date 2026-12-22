@@ -1,0 +1,63 @@
+{
+  "conditionId": "0x01e63c0c8afe163335da492e69f0ece5ea000000000000000000000000000000",
+  "slug": "nba-okc-min-2026-12-25-total-235pt5",
+  "question": "Thunder vs. Timberwolves: O/U 235.5",
+  "eventSlug": "nba-okc-min-2026-12-25",
+  "eventTitle": "Thunder vs. Timberwolves",
+  "eventId": "1543102",
+  "clobTokenIds": [
+    "859102116420083687552820607988347397922687986333060697105149148173332119552",
+    "859102116420083687552820607988347397922687986333060697105149148173332119553"
+  ],
+  "outcomes": [
+    "Over",
+    "Under"
+  ],
+  "endDate": "2026-12-26T01:00:00Z",
+  "negRisk": false,
+  "tags": [
+    {
+      "id": "1",
+      "label": "Sports",
+      "slug": "sports",
+      "forceShow": false,
+      "publishedAt": "2023-10-24 22:37:50.296+00",
+      "updatedBy": 15,
+      "createdAt": "2023-10-24T22:37:50.31Z",
+      "updatedAt": "2026-04-17T20:47:16.461062Z",
+      "forceHide": true
+    },
+    {
+      "id": "745",
+      "label": "NBA",
+      "slug": "nba",
+      "forceShow": false,
+      "publishedAt": "2023-12-18 18:24:38.08+00",
+      "createdAt": "2023-12-18T18:24:38.098Z",
+      "updatedAt": "2026-04-17T17:28:34.430568Z"
+    },
+    {
+      "id": "100639",
+      "label": "Games",
+      "slug": "games",
+      "forceShow": false,
+      "createdAt": "2024-09-23T22:41:37.670714Z",
+      "updatedAt": "2026-03-09T22:28:03.358133Z"
+    },
+    {
+      "id": "28",
+      "label": "Basketball",
+      "slug": "basketball",
+      "forceShow": false,
+      "publishedAt": "2023-11-02 21:04:25.152+00",
+      "createdAt": "2023-11-02T21:04:25.158Z",
+      "updatedAt": "2026-04-17T20:16:02.304942Z"
+    }
+  ],
+  "resolved": false,
+  "resolvedAt": null,
+  "backfillPending": true,
+  "history": [
+{"timestamp":"2026-12-22T08:23:33Z","impliedProbability":0.295,"volume24hr":0.0,"volume":null,"liquidity":365.65,"spread":0.59,"oneDayPriceChange":null,"oneWeekPriceChange":null}
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "conditionId": "0x01b488626aa9a2bf47db7bddc2463c7d52000000000000000000000000000000",
+  "slug": "nba-bkn-nyk-2026-12-27",
+  "question": "Nets vs. Knicks",
+  "eventSlug": "nba-bkn-nyk-2026-12-27",
+  "eventTitle": "Nets vs. Knicks",
+  "eventId": "1553169",
+  "clobTokenIds": [
+    "771286611054199474201530186033463002742641228069272157170474077977814499328",
+    "771286611054199474201530186033463002742641228069272157170474077977814499329"
+  ],
+  "outcomes": [
+    "Nets",
+    "Knicks"
+  ],
+  "endDate": "2026-12-27T23:00:00Z",
+  "negRisk": false,
+  "tags": [
+    {
+      "id": "1",
+      "label": "Sports",
+      "slug": "sports",
+      "forceShow": false,
+      "publishedAt": "2023-10-24 22:37:50.296+00",
+      "updatedBy": 15,
+      "createdAt": "2023-10-24T22:37:50.31Z",
+      "updatedAt": "2026-04-17T20:47:16.461062Z",
+      "forceHide": true
+    },
+    {
+      "id": "745",
+      "label": "NBA",
+      "slug": "nba",
+      "forceShow": false,
+      "publishedAt": "2023-12-18 18:24:38.08+00",
+      "createdAt": "2023-12-18T18:24:38.098Z",
+      "updatedAt": "2026-04-17T17:28:34.430568Z"
+    },
+    {
+      "id": "100639",
+      "label": "Games",
+      "slug": "games",
+      "forceShow": false,
+      "createdAt": "2024-09-23T22:41:37.670714Z",
+      "updatedAt": "2026-03-09T22:28:03.358133Z"
+    },
+    {
+      "id": "28",
+      "label": "Basketball",
+      "slug": "basketball",
+      "forceShow": false,
+      "publishedAt": "2023-11-02 21:04:25.152+00",
+      "createdAt": "2023-11-02T21:04:25.158Z",
+      "updatedAt": "2026-04-17T20:16:02.304942Z"
+    }
+  ],
+  "resolved": false,
+  "resolvedAt": null,
+  "backfillPending": true,
+  "history": [
+{"timestamp":"2026-12-22T08:23:33Z","impliedProbability":0.235,"volume24hr":21.263391,"volume":21.263391,"liquidity":12139.67726105,"spread":0.09,"oneDayPriceChange":null,"oneWeekPriceChange":-0.01}
+  ]
+}
