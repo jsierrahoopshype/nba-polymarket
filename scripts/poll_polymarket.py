@@ -52,7 +52,7 @@ import requests
 # --- Configuration ----------------------------------------------------------
 
 GAMMA = "https://gamma-api.polymarket.com"
-CLOB = "https://clob.polymarket.com"
+DATA_API = "https://data-api.polymarket.com"
 NBA_TAG_ID = 745
 PAGE_LIMIT = 100
 
@@ -75,6 +75,16 @@ SWEEP_MIN_FEED_FRACTION = 0.10
 # away with today's reading and flagged "backfillPending"; later runs fetch its
 # past prices with whatever budget they have left.
 BACKFILL_BUDGET_SECONDS = 240
+
+# Stop asking for past prices for the rest of the run after this many failures in
+# a row: the service is down or has moved, and every try costs seconds.
+BACKFILL_MAX_FAILURES = 5
+BACKFILL_MAX_PAGES = 5
+
+# Polymarket retired the old price-history address on Dec 11, 2026. Markets first
+# seen from then until this fix were saved as "no past prices" when the request
+# had really failed; they are asked for again (see needs_backfill).
+OLD_HISTORY_RETIRED = "2026-12-11T11:10:00Z"
 
 HEADERS = {
     "User-Agent": (
@@ -237,45 +247,53 @@ def fetch_event_by_slug(slug):
 
 def backfill_history(clob_token_ids):
     """
-    Best-effort: on the FIRST time we see a market, try to seed its history
-    from the CLOB price-history endpoint so charts have some past context.
+    Past hourly prices of a market, so charts have some context from day one.
 
     This only fills timestamp + impliedProbability; the other snapshot fields
-    are unknown for historical points and are stored as null. Returns [] on any
-    failure (resolved markets in particular return nothing here).
+    are unknown for historical points and are stored as null. Returns [] when
+    the market has no past prices. Raises when the request fails, so a failure
+    is never mistaken for "no past prices".
     """
     if not clob_token_ids:
         return []
-    yes_token = clob_token_ids[0]
-    try:
-        data = http_get(
-            f"{CLOB}/prices-history",
-            params={"market": yes_token, "interval": "max", "fidelity": 60},
-        )
-    except Exception:  # noqa: BLE001 - backfill is optional, never fatal
-        return []
-
-    points = data.get("history") or []
+    params = {"token_id": clob_token_ids[0], "interval": "max", "bucket_seconds": 3600}
     snapshots = []
-    for point in points:
-        try:
-            ts = datetime.fromtimestamp(int(point["t"]), tz=timezone.utc)
-            price = float(point["p"])
-        except (KeyError, TypeError, ValueError):
-            continue
-        snapshots.append(
-            {
-                "timestamp": iso(ts),
-                "impliedProbability": price,
-                "volume24hr": None,
-                "volume": None,
-                "liquidity": None,
-                "spread": None,
-                "oneDayPriceChange": None,
-                "oneWeekPriceChange": None,
-            }
-        )
+    for _ in range(BACKFILL_MAX_PAGES):
+        data = http_get(f"{DATA_API}/v2/prices-history", params=params, retries=2)
+        points = data["data"]          # missing = the format changed: a failure
+        for point in points or []:
+            try:
+                ts = datetime.fromtimestamp(int(point["timestamp"]), tz=timezone.utc)
+                price = float(point["price"])
+            except (KeyError, TypeError, ValueError):
+                continue
+            snapshots.append(
+                {
+                    "timestamp": iso(ts),
+                    "impliedProbability": price,
+                    "volume24hr": None,
+                    "volume": None,
+                    "liquidity": None,
+                    "spread": None,
+                    "oneDayPriceChange": None,
+                    "oneWeekPriceChange": None,
+                }
+            )
+        page = data.get("pagination") or {}
+        if not page.get("has_more") or not page.get("next_cursor"):
+            break
+        params = {**params, "cursor": page["next_cursor"]}
     return snapshots
+
+
+def needs_backfill(record):
+    """True while a market's past prices are still owed to it."""
+    if record.get("backfillPending"):
+        return True
+    if record.get("backfilled"):
+        return False
+    first = min((s["timestamp"] for s in record.get("history") or []), default="")
+    return first > OLD_HISTORY_RETIRED
 
 
 class BackfillBudget:
@@ -286,18 +304,28 @@ class BackfillBudget:
         self.clock = clock
         self.done = 0
         self.deferred = 0
+        self.failed = 0
+        self.failed_in_a_row = 0
+        self.last_error = ""
 
     def fetch(self, clob_token_ids):
-        """Past snapshots, or None when the budget is used up (try next run)."""
-        if self.left <= 0:
+        """Past snapshots, or None when there was no time or it failed (try next run)."""
+        if self.left <= 0 or self.failed_in_a_row >= BACKFILL_MAX_FAILURES:
             self.deferred += 1
             return None
         start = self.clock()
         try:
-            return backfill_history(clob_token_ids)
+            past = backfill_history(clob_token_ids)
+        except Exception as exc:  # noqa: BLE001 - optional, never fatal
+            self.failed += 1
+            self.failed_in_a_row += 1
+            self.last_error = str(exc)[:200]
+            return None
         finally:
             self.left -= self.clock() - start
-            self.done += 1
+        self.done += 1
+        self.failed_in_a_row = 0
+        return past
 
 
 # --- History compaction ------------------------------------------------------
@@ -431,22 +459,22 @@ def process_market(event, market, now, budget=None):
         # Try to seed some past history the first time we see this market.
         past = budget.fetch(record["clobTokenIds"])
         record["history"] = past or []
-        if past is None:
-            record["backfillPending"] = True
+        record["backfillPending" if past is None else "backfilled"] = True
     else:
         record = json.loads(live_path.read_text(encoding="utf-8"))
         record.setdefault("history", [])
         record.setdefault("resolved", False)
         record.setdefault("resolvedAt", None)
         record.setdefault("negRisk", None)
-        if record.get("backfillPending"):
+        if needs_backfill(record):
             past = budget.fetch(record.get("clobTokenIds"))
             if past is not None:
                 # Only points older than our own first reading: ours carry
                 # volume and liquidity, the backfilled ones don't.
                 first = min((s["timestamp"] for s in record["history"]), default=iso(now))
                 record["history"] = [s for s in past if s["timestamp"] < first] + record["history"]
-                del record["backfillPending"]
+                record.pop("backfillPending", None)
+                record["backfilled"] = True
 
     # Keep negRisk fresh from the parent event. This also backfills files that
     # were created before we started capturing the flag.
@@ -573,9 +601,12 @@ def main():
             market_count += 1
 
     print(
-        f"Backfills: {budget.done} fetched, {budget.deferred} left for later runs",
+        f"Backfills: {budget.done} fetched, {budget.failed} failed, "
+        f"{budget.deferred} left for later runs",
         flush=True,
     )
+    if budget.failed:
+        print(f"::warning::Past prices could not be fetched: {budget.last_error}", flush=True)
 
     swept = sweep_stale_markets(seen_ids, now, budget)
 
