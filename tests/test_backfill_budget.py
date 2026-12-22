@@ -8,6 +8,7 @@ from pathlib import Path
 from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
+sys.modules.setdefault("requests", mock.MagicMock())  # the test job has no requests; nothing here goes online
 import poll_polymarket as P  # noqa: E402
 
 NOW = datetime(2026, 12, 22, 8, 0, tzinfo=timezone.utc)
