@@ -1,0 +1,54 @@
+{
+  "conditionId": "0x02637f9c214dc75132cd1dc03bac233599000b00000000000000000000000300",
+  "slug": "nba-gsw-lac-2026-12-23-exact-margin-away-16-20",
+  "question": "Exact Margin: Warriors by 16-20",
+  "eventSlug": "nba-gsw-lac-2026-12-23-exact-margin",
+  "eventTitle": "Warriors vs. Clippers - Exact Margin",
+  "eventId": "1607294",
+  "clobTokenIds": [
+    "1080424287624617180628718100678733212608229420407701422124789331719165575936",
+    "1080424287624617180628718100678733212608229420407701422124789331719165575937"
+  ],
+  "outcomes": [
+    "Yes",
+    "No"
+  ],
+  "endDate": "2026-12-24T03:30:00Z",
+  "negRisk": true,
+  "tags": [
+    {
+      "id": "1",
+      "label": "Sports",
+      "slug": "sports",
+      "forceShow": false,
+      "publishedAt": "2023-10-24 22:37:50.296+00",
+      "updatedBy": 15,
+      "createdAt": "2023-10-24T22:37:50.31Z",
+      "updatedAt": "2026-12-22T15:00:04.445199Z",
+      "forceHide": true
+    },
+    {
+      "id": "745",
+      "label": "NBA",
+      "slug": "nba",
+      "forceShow": false,
+      "publishedAt": "2023-12-18 18:24:38.08+00",
+      "createdAt": "2023-12-18T18:24:38.098Z",
+      "updatedAt": "2026-12-22T15:01:18.16955Z"
+    },
+    {
+      "id": "100639",
+      "label": "Games",
+      "slug": "games",
+      "forceShow": false,
+      "createdAt": "2024-09-23T22:41:37.670714Z",
+      "updatedAt": "2026-12-22T15:03:43.242656Z"
+    }
+  ],
+  "resolved": false,
+  "resolvedAt": null,
+  "backfilled": true,
+  "history": [
+{"timestamp":"2026-12-23T13:38:29Z","impliedProbability":0.38,"volume24hr":null,"volume":null,"liquidity":null,"spread":null,"oneDayPriceChange":null,"oneWeekPriceChange":null}
+  ]
+}

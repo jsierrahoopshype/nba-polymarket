@@ -1,0 +1,54 @@
+{
+  "conditionId": "0x0260229b12b4ea5b699b8160900a369b94000b00000000000000000000000a00",
+  "slug": "nba-min-mil-2026-12-23-exact-margin-other",
+  "question": "Exact Margin: Other",
+  "eventSlug": "nba-min-mil-2026-12-23-exact-margin",
+  "eventTitle": "Timberwolves vs. Bucks - Exact Margin",
+  "eventId": "1607268",
+  "clobTokenIds": [
+    "1074481855522827512326170956873657219555413609655924136894642727649030441472",
+    "1074481855522827512326170956873657219555413609655924136894642727649030441473"
+  ],
+  "outcomes": [
+    "Yes",
+    "No"
+  ],
+  "endDate": "2026-12-24T01:00:00Z",
+  "negRisk": true,
+  "tags": [
+    {
+      "id": "1",
+      "label": "Sports",
+      "slug": "sports",
+      "forceShow": false,
+      "publishedAt": "2023-10-24 22:37:50.296+00",
+      "updatedBy": 15,
+      "createdAt": "2023-10-24T22:37:50.31Z",
+      "updatedAt": "2026-12-22T15:00:04.445199Z",
+      "forceHide": true
+    },
+    {
+      "id": "745",
+      "label": "NBA",
+      "slug": "nba",
+      "forceShow": false,
+      "publishedAt": "2023-12-18 18:24:38.08+00",
+      "createdAt": "2023-12-18T18:24:38.098Z",
+      "updatedAt": "2026-12-22T15:01:18.16955Z"
+    },
+    {
+      "id": "100639",
+      "label": "Games",
+      "slug": "games",
+      "forceShow": false,
+      "createdAt": "2024-09-23T22:41:37.670714Z",
+      "updatedAt": "2026-12-22T15:03:43.242656Z"
+    }
+  ],
+  "resolved": false,
+  "resolvedAt": null,
+  "backfilled": true,
+  "history": [
+{"timestamp":"2026-12-23T13:38:29Z","impliedProbability":0.495,"volume24hr":null,"volume":null,"liquidity":null,"spread":null,"oneDayPriceChange":null,"oneWeekPriceChange":null}
+  ]
+}
