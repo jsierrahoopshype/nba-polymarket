@@ -1,0 +1,63 @@
+{
+  "conditionId": "0x01ee88d5641ff0e821422480c6d6ea8c18000000000000000000000000000000",
+  "slug": "nba-min-mil-2026-12-23-points-lamelo-ball-39pt5",
+  "question": "LaMelo Ball: Points O/U 39.5",
+  "eventSlug": "nba-min-mil-2026-12-23",
+  "eventTitle": "Timberwolves vs. Bucks",
+  "eventId": "1532533",
+  "clobTokenIds": [
+    "873766840516694427984191987322789310551564401026697029114680517450765697024",
+    "873766840516694427984191987322789310551564401026697029114680517450765697025"
+  ],
+  "outcomes": [
+    "Yes",
+    "No"
+  ],
+  "endDate": "2026-12-24T01:00:00Z",
+  "negRisk": false,
+  "tags": [
+    {
+      "id": "1",
+      "label": "Sports",
+      "slug": "sports",
+      "forceShow": false,
+      "publishedAt": "2023-10-24 22:37:50.296+00",
+      "updatedBy": 15,
+      "createdAt": "2023-10-24T22:37:50.31Z",
+      "updatedAt": "2026-12-22T15:00:04.445199Z",
+      "forceHide": true
+    },
+    {
+      "id": "745",
+      "label": "NBA",
+      "slug": "nba",
+      "forceShow": false,
+      "publishedAt": "2023-12-18 18:24:38.08+00",
+      "createdAt": "2023-12-18T18:24:38.098Z",
+      "updatedAt": "2026-12-22T15:01:18.16955Z"
+    },
+    {
+      "id": "100639",
+      "label": "Games",
+      "slug": "games",
+      "forceShow": false,
+      "createdAt": "2024-09-23T22:41:37.670714Z",
+      "updatedAt": "2026-12-22T15:03:43.242656Z"
+    },
+    {
+      "id": "28",
+      "label": "Basketball",
+      "slug": "basketball",
+      "forceShow": false,
+      "publishedAt": "2023-11-02 21:04:25.152+00",
+      "createdAt": "2023-11-02T21:04:25.158Z",
+      "updatedAt": "2026-12-22T15:00:06.092987Z"
+    }
+  ],
+  "resolved": false,
+  "resolvedAt": null,
+  "backfilled": true,
+  "history": [
+{"timestamp":"2026-12-23T12:16:07Z","impliedProbability":0.04,"volume24hr":null,"volume":null,"liquidity":null,"spread":null,"oneDayPriceChange":null,"oneWeekPriceChange":null}
+  ]
+}
