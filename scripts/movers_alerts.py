@@ -30,7 +30,8 @@ unless it moves 2x the market's category threshold for that channel again
 (state: alerts_state.last_alert),
 and the digest keeps only the biggest mover per event.
 
-The digest is gated on negRisk + unresolved + ALERT_VOLUME_FLOOR and a per-category
+The digest is gated on negRisk (or a trade / next-team / coach-change event
+title, see is_movement_market) + unresolved + ALERT_VOLUME_FLOOR and a per-category
 24h floor (awards 4, futures/other 2 points; a quiet day showing one or two lines is
 correct, and a slot with no market clearing its floor posts nothing). Resolved markets are
 excluded; the instant channel additionally skips near-settled prices.
@@ -406,6 +407,28 @@ def market_category(m):
     return (_match_category((m.get("eventTitle") or "").strip())
             or _match_category((m.get("question") or "").strip())
             or "other")
+
+
+# Trade / next-team / coach-change events, detected by event title only. They are
+# often a list of independent yes/no markets (negRisk = false), e.g. "NBA: Players
+# to be Traded Before the 2027 Trade Deadline", and the digest lets them in anyway.
+# Thresholds are not decided here: that stays with market_category().
+_MOVEMENT_RE = re.compile(r"\btrad(e|es|ed|ing)\b|"
+                          r"\bnext teams?\b(?! to\b)", re.I)   # not "Next Team to Win ..."
+_COACH_RE = re.compile(r"\bcoach(es|ing)?\b", re.I)
+_COACH_CHANGE_RE = re.compile(r"\bhead coach|\b(next|new|fired?|firing|hired?|hiring|out|"
+                              r"replaced?|leaves?|leaving|resigns?|changes?)\b", re.I)
+# Coach of the Year is an award, never a coaching change.
+_COACH_AWARD_RE = re.compile(r"\bcoach(es)? of the\b|\bCOY\b", re.I)
+
+
+def is_movement_market(m):
+    """True for trade, next-team and coach-change markets, by event title."""
+    title = m.get("eventTitle") or ""
+    if _COACH_AWARD_RE.search(title):
+        return False
+    return bool(_MOVEMENT_RE.search(title)
+                or (_COACH_RE.search(title) and _COACH_CHANGE_RE.search(title)))
 
 
 def category_threshold(m, channel):
@@ -1020,7 +1043,9 @@ def run_digest(force=False):
     max_swing = 0.0                                # biggest 24h move among real candidates
     for m in index.get("markets", []):
         cid = m.get("conditionId")
-        if not cid or not m.get("negRisk") or m.get("resolved") or not loud_enough(m):
+        if not cid or m.get("resolved") or not loud_enough(m):
+            continue
+        if not (m.get("negRisk") or is_movement_market(m)):
             continue
         if slack_muted(m):
             continue                               # muted type (see SLACK_MUTED_MARKET_TYPES)
