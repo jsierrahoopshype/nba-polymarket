@@ -1,0 +1,54 @@
+{
+  "conditionId": "0x024e0c46d385380be1d10b558f17c84a93000b00000000000000000000000100",
+  "slug": "nba-sas-nyk-2026-12-25-exact-margin-away-6-10",
+  "question": "Exact Margin: Spurs by 6-10",
+  "eventSlug": "nba-sas-nyk-2026-12-25-exact-margin",
+  "eventTitle": "Spurs vs. Knicks - Exact Margin",
+  "eventId": "1616203",
+  "clobTokenIds": [
+    "1042524498647371573476480866823927164115714364688226200587982546519778656512",
+    "1042524498647371573476480866823927164115714364688226200587982546519778656513"
+  ],
+  "outcomes": [
+    "Yes",
+    "No"
+  ],
+  "endDate": "2026-12-25T17:00:00Z",
+  "negRisk": true,
+  "tags": [
+    {
+      "id": "1",
+      "label": "Sports",
+      "slug": "sports",
+      "forceShow": false,
+      "publishedAt": "2023-10-24 22:37:50.296+00",
+      "updatedBy": 15,
+      "createdAt": "2023-10-24T22:37:50.31Z",
+      "updatedAt": "2026-12-22T15:00:04.445199Z",
+      "forceHide": true
+    },
+    {
+      "id": "745",
+      "label": "NBA",
+      "slug": "nba",
+      "forceShow": false,
+      "publishedAt": "2023-12-18 18:24:38.08+00",
+      "createdAt": "2023-12-18T18:24:38.098Z",
+      "updatedAt": "2026-12-22T15:01:18.16955Z"
+    },
+    {
+      "id": "100639",
+      "label": "Games",
+      "slug": "games",
+      "forceShow": false,
+      "createdAt": "2024-09-23T22:41:37.670714Z",
+      "updatedAt": "2026-12-22T15:03:43.242656Z"
+    }
+  ],
+  "resolved": false,
+  "resolvedAt": null,
+  "backfilled": true,
+  "history": [
+{"timestamp":"2026-12-25T13:37:29Z","impliedProbability":0.44,"volume24hr":null,"volume":null,"liquidity":null,"spread":null,"oneDayPriceChange":null,"oneWeekPriceChange":null}
+  ]
+}

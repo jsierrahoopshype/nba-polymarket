@@ -1,0 +1,54 @@
+{
+  "conditionId": "0x0246ab82604678512e08cb2a652c6f2997000b00000000000000000000000300",
+  "slug": "nba-phi-lal-2026-12-25-exact-margin-away-16-20",
+  "question": "Exact Margin: 76ers by 16-20",
+  "eventSlug": "nba-phi-lal-2026-12-25-exact-margin",
+  "eventTitle": "76ers vs. Lakers - Exact Margin",
+  "eventId": "1616202",
+  "clobTokenIds": [
+    "1029488705258357267882225448414322493292762314355045809858176855908158538496",
+    "1029488705258357267882225448414322493292762314355045809858176855908158538497"
+  ],
+  "outcomes": [
+    "Yes",
+    "No"
+  ],
+  "endDate": "2026-12-25T22:00:00Z",
+  "negRisk": true,
+  "tags": [
+    {
+      "id": "1",
+      "label": "Sports",
+      "slug": "sports",
+      "forceShow": false,
+      "publishedAt": "2023-10-24 22:37:50.296+00",
+      "updatedBy": 15,
+      "createdAt": "2023-10-24T22:37:50.31Z",
+      "updatedAt": "2026-12-22T15:00:04.445199Z",
+      "forceHide": true
+    },
+    {
+      "id": "745",
+      "label": "NBA",
+      "slug": "nba",
+      "forceShow": false,
+      "publishedAt": "2023-12-18 18:24:38.08+00",
+      "createdAt": "2023-12-18T18:24:38.098Z",
+      "updatedAt": "2026-12-22T15:01:18.16955Z"
+    },
+    {
+      "id": "100639",
+      "label": "Games",
+      "slug": "games",
+      "forceShow": false,
+      "createdAt": "2024-09-23T22:41:37.670714Z",
+      "updatedAt": "2026-12-22T15:03:43.242656Z"
+    }
+  ],
+  "resolved": false,
+  "resolvedAt": null,
+  "backfilled": true,
+  "history": [
+{"timestamp":"2026-12-25T13:37:29Z","impliedProbability":0.4,"volume24hr":null,"volume":null,"liquidity":null,"spread":null,"oneDayPriceChange":null,"oneWeekPriceChange":null}
+  ]
+}
