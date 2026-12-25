@@ -1,12 +1,6 @@
 {
   "history": [
     {
-      "date": "2026-11-23",
-      "checked": 102,
-      "broken": 0,
-      "rate": 0.0
-    },
-    {
       "date": "2026-11-24",
       "checked": 101,
       "broken": 0,
@@ -179,31 +173,20 @@
       "checked": 107,
       "broken": 2,
       "rate": 0.0187
+    },
+    {
+      "date": "2026-12-25",
+      "checked": 106,
+      "broken": 0,
+      "rate": 0.0
     }
   ],
   "lastWeeklyPost": "2026-W52",
-  "lastRun": "2026-12-24T08:15:43Z",
-  "checked": 107,
-  "ok": 105,
-  "broken": 2,
+  "lastRun": "2026-12-25T08:15:39Z",
+  "checked": 106,
+  "ok": 106,
+  "broken": 0,
   "errors": 0,
-  "rate": 0.0187,
-  "brokenMarkets": [
-    {
-      "question": "Will Portland Trail Blazers win the 2027 NBA Finals?",
-      "slug": "will-portland-trail-blazers-win-the-2027-nba-finals",
-      "eventSlug": "nba-2027-champion",
-      "hoopsmatic_url": "https://hoopsmatic.com/polymarket/market/will-portland-trail-blazers-win-the-2027-nba-finals/",
-      "status": 502,
-      "ourPageUp": true
-    },
-    {
-      "question": "Will Steph Curry's next team be Charlotte Hornets?",
-      "slug": "will-steph-currys-next-team-be-charlotte-hornets-20260731023145457",
-      "eventSlug": "nba-steph-curry-next-team-20260731023145453",
-      "hoopsmatic_url": "https://hoopsmatic.com/polymarket/market/will-steph-currys-next-team-be-charlotte-hornets/",
-      "status": 502,
-      "ourPageUp": true
-    }
-  ]
+  "rate": 0.0,
+  "brokenMarkets": []
 }
