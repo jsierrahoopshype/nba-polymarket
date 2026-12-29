@@ -1,0 +1,54 @@
+{
+  "conditionId": "0x02115e156ab944ef7d322f47626b18b6b9000b00000000000000000000000a00",
+  "slug": "nba-chi-atl-2026-12-29-exact-margin-other",
+  "question": "Exact Margin: Other",
+  "eventSlug": "nba-chi-atl-2026-12-29-exact-margin",
+  "eventTitle": "Bulls vs. Hawks - Exact Margin",
+  "eventId": "1636287",
+  "clobTokenIds": [
+    "935311438822561911236308690548962095482030666610616739497219130346639985152",
+    "935311438822561911236308690548962095482030666610616739497219130346639985153"
+  ],
+  "outcomes": [
+    "Yes",
+    "No"
+  ],
+  "endDate": "2026-12-30T00:00:00Z",
+  "negRisk": true,
+  "tags": [
+    {
+      "id": "1",
+      "label": "Sports",
+      "slug": "sports",
+      "forceShow": false,
+      "publishedAt": "2023-10-24 22:37:50.296+00",
+      "updatedBy": 15,
+      "createdAt": "2023-10-24T22:37:50.31Z",
+      "updatedAt": "2026-12-22T15:00:04.445199Z",
+      "forceHide": true
+    },
+    {
+      "id": "745",
+      "label": "NBA",
+      "slug": "nba",
+      "forceShow": false,
+      "publishedAt": "2023-12-18 18:24:38.08+00",
+      "createdAt": "2023-12-18T18:24:38.098Z",
+      "updatedAt": "2026-12-22T15:01:18.16955Z"
+    },
+    {
+      "id": "100639",
+      "label": "Games",
+      "slug": "games",
+      "forceShow": false,
+      "createdAt": "2024-09-23T22:41:37.670714Z",
+      "updatedAt": "2026-12-22T15:03:43.242656Z"
+    }
+  ],
+  "resolved": false,
+  "resolvedAt": null,
+  "backfilled": true,
+  "history": [
+{"timestamp":"2026-12-29T13:39:20Z","impliedProbability":0.495,"volume24hr":0.0,"volume":null,"liquidity":1.6,"spread":0.99,"oneDayPriceChange":null,"oneWeekPriceChange":null}
+  ]
+}
