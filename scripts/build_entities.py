@@ -47,8 +47,8 @@ SITE_BASE = "https://jsierrahoopshype.github.io/nba-polymarket"
 
 # Image sources. Headshots are the one HoopsMatic headshot look: nba-headshots'
 # face-fill/ folder (face fills a circle, transparent WebP, 160px), keyed by the
-# roster's headshot stem (<nba_id>-<slug>). Every size used here is <= 80px, so
-# the 160px set is enough. FACE_FILL_STEMS_PATH (vendored from nba-headshots) lists
+# roster's headshot stem (<nba_id>-<slug>). Faces over 64px (a player page's own)
+# take the same file from face-fill-320/. FACE_FILL_STEMS_PATH (vendored from nba-headshots) lists
 # the players that have a file; anyone else gets no picture.
 # Served from hoopsmatic.com's mirror of nba-headshots (same file paths), never
 # github.io: no third-party requests from the static docs/ pages or entities.json.
@@ -228,7 +228,8 @@ SITEMAP_STATE_PATH = DATA_DIR / "sitemap_lastmod.json"
 
 def write_if_changed(path, content, stats):
     """Write only when the bytes differ, so unchanged pages don't churn."""
-    CONTENT_HASH[path] = slm.content_hash(content)
+    # the photo's folder is decoration: hashed as face-fill, so a sharper file moves no lastmod
+    CONTENT_HASH[path] = slm.content_hash(content.replace("/face-fill-320/", "/face-fill/"))
     path.parent.mkdir(parents=True, exist_ok=True)
     if path.exists() and path.read_text(encoding="utf-8") == content:
         stats["skipped"] += 1
@@ -294,7 +295,7 @@ def entity_page(kind, slug, name, sub, img, markets):
         "ids": [m["conditionId"] for m in markets],
     }
     if kind == "player":
-        head_img = face_html(name, img, 72, "eimg", alt=name) + "\n"
+        head_img = face_html(name, img and img.replace("/face-fill/", "/face-fill-320/"), 72, "eimg", alt=name) + "\n"
     else:
         head_img = (f'<img class="eimg" src="{img}" alt="{esc(name)}" loading="lazy" '
                     "width=\"72\" height=\"72\" onerror=\"this.onerror=null;this.style.display='none'\">\n")

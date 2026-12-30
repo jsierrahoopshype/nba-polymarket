@@ -64,9 +64,15 @@ class DocsHeadshotsTest(unittest.TestCase):
         self.assertEqual(hits, [], f"{len(hits)} docs/ files still use github headshot URLs, "
                                    f"e.g. {hits[:5]}")
 
+    def test_circle_is_the_approved_grey(self):
+        css = (ROOT / "docs" / "styles.css").read_text(encoding="utf-8")
+        for rule in re.findall(r"^(?:span)?\.ph[^{]*\{[^}]*\}", css, re.M):
+            if "background:#" in rule:
+                self.assertIn("background:#f0f0f2", rule)
+
     def test_player_pages_use_hoopsmatic_headshots(self):
         page = (ROOT / "docs" / "player" / "cade-cunningham" / "index.html").read_text(encoding="utf-8")
-        self.assertIn("https://hoopsmatic.com/img/nba-headshots/players/headshots/face-fill/"
+        self.assertIn("https://hoopsmatic.com/img/nba-headshots/players/headshots/face-fill-320/"
                       "1630595-cade-cunningham.webp", page)
 
 
