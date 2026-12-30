@@ -164,7 +164,9 @@ page links to. Same top level as the index (`lastUpdated`, `count`, `markets`).
 
 Each entry: `conditionId`, `slug`, `question`, `eventSlug`, `eventTitle`,
 `eventId`, `tags`, `resolvedAt`, `finalProbability` (the price it closed at),
-`outcome` (`"Yes"`/`"No"`/null), and `volume`.
+`outcome` (`"Yes"`/`"No"`, or the name of the outcome that won: a team, `"Over"`,
+`"Under"`; null when unknown), and `volume`. `finalProbability` is always the
+first outcome's price, so `0` with `outcome: "Kings"` means the Kings won.
 
 ---
 

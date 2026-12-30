@@ -245,6 +245,8 @@ def build_entry(record, now):
         # a settled market never shows one, and they were half of this file
         "sparkline": [] if record.get("resolved") else build_sparkline(points, now),
         "resolved": bool(record.get("resolved")),
+        **({"outcome": settled_outcome(record, latest.get("impliedProbability"))}
+           if record.get("resolved") else {}),
         "resolvedAt": record.get("resolvedAt"),
     }
 
@@ -284,6 +286,22 @@ def is_game_prop(record):
     return not GAME_WINNER_SLUG.fullmatch(record.get("slug") or "")
 
 
+def settled_outcome(record, final):
+    """
+    How a market ended, in its own words: "Yes"/"No", or the outcome's name
+    when it has one ("Trail Blazers", "Over"). `final` is the price of the first
+    outcome, so 0 means that the second one won.
+    """
+    if final is None:
+        return None
+    names = record.get("outcomes")
+    if not (isinstance(names, list) and len(names) == 2 and all(names)):
+        names = ["Yes", "No"]
+    if list(names) == ["Yes", "No"] and " O/U " in (record.get("question") or ""):
+        names = ["Over", "Under"]     # "Points O/U 29.5": yes is over
+    return str(names[0] if final >= 0.5 else names[1])
+
+
 def build_resolved_entry(record):
     """
     A slim entry for the resolved/archive directory page. The full history (and
@@ -292,9 +310,6 @@ def build_resolved_entry(record):
     """
     latest = latest_snapshot(record.get("history") or []) or {}
     final = latest.get("impliedProbability")
-    outcome = None
-    if final is not None:
-        outcome = "Yes" if final >= 0.5 else "No"
     return {
         "conditionId": record.get("conditionId"),
         "slug": record.get("slug"),
@@ -305,7 +320,7 @@ def build_resolved_entry(record):
         "tags": trim_tags(record.get("tags")),
         "resolvedAt": record.get("resolvedAt"),
         "finalProbability": final,
-        "outcome": outcome,
+        "outcome": settled_outcome(record, final),
         "volume": latest.get("volume"),
     }
 

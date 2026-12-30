@@ -241,13 +241,47 @@ def write_if_changed(path, content, stats):
 _SLUG_TO_ABBREV = {v[3]: k for k, v in TEAMS.items()}
 
 
+RECENT_SETTLED = 8
+
+
+def settled_note(market):
+    """"Over · Dec 29": how it ended, and the day of the game (or of settling)."""
+    day = day_label(market)
+    return " · ".join(x for x in (market.get("outcome"), day) if x)
+
+
+def day_label(market):
+    """The date in a game's slug (its US date), else the day it settled."""
+    found = re.search(r"\d{4}-\d{2}-\d{2}", market.get("eventSlug") or "")
+    text = found.group(0) if found else (market.get("resolvedAt") or "")[:10]
+    try:
+        when = datetime.strptime(text, "%Y-%m-%d")
+    except ValueError:
+        return ""
+    return f"{when:%b} {when.day}"
+
+
 def entity_page(kind, slug, name, sub, img, markets):
     """One entity page: static SEO shell + client-filled live table."""
     desc = (f"Live Polymarket betting odds and implied probabilities for {name} — "
             f"championship, awards, props and more, updated continuously on the "
             f"HoopsMatic NBA Polymarket tracker.")
     # static, crawlable list of the entity's markets (no volatile numbers)
-    if markets:
+    if markets and all(m.get("resolved") for m in markets):
+        # Nothing open: say so, and show how the latest ones ended. (Listing all
+        # of the week's props made these pages 150 lines long.)
+        latest = sorted(markets, key=lambda m: (m.get("resolvedAt") or "", m.get("volume") or 0),
+                        reverse=True)[:RECENT_SETTLED]
+        items = "".join(
+            f'<li><a href="../../market.html?id={esc(m["conditionId"])}">'
+            f'<span>{esc(m["question"])}</span>'
+            f'<span class="res">{esc(settled_note(m))}</span></a></li>' for m in latest)
+        body = (f'<div class="empty brief">No open markets on {esc(name)} right now. '
+                f'<a href="../../index.html">Browse all markets →</a></div>'
+                f'<h2 class="settled-head">Recently settled</h2>'
+                f'<ul class="seo-list settled">{items}</ul>')
+        markets = []      # nothing for entity.js to fill in
+    elif markets:
         items = "".join(
             f'<li><a href="../../market.html?id={esc(m["conditionId"])}">'
             f'{esc(m["question"])}</a></li>' for m in markets)

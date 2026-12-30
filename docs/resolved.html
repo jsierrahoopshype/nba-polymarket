@@ -43,12 +43,6 @@
 let ALL = [];
 let SHOW_LOWVOL = false;
 
-function outcomeBadge(m) {
-  if (m.outcome === 'Yes') return '<span class="oc yes">YES</span>';
-  if (m.outcome === 'No')  return '<span class="oc no">NO</span>';
-  return '<span class="dash">—</span>';
-}
-
 function rowHtml(m) {
   return '<tr data-id="' + esc(m.conditionId) + '">' +
     '<td class="name">' + entityThumb(m.conditionId) +
@@ -56,7 +50,7 @@ function rowHtml(m) {
       '<span class="ev">' + esc(m.eventTitle || '') + '</span>' + entityChips(m.conditionId) + '</td>' +
     '<td><span class="cat">' + esc(categoryOf(m).label) + '</span></td>' +
     '<td>' + outcomeBadge(m) + '</td>' +
-    '<td class="pct">' + fmtPct(m.finalProbability) + '</td>' +
+    '<td class="pct">' + closedAt(m) + '</td>' +
     '<td class="vol">' + fmtVol(m.volume) + '</td>' +
     '<td>' + fmtDate(m.resolvedAt) + '</td>' +
   '</tr>';
@@ -68,7 +62,7 @@ function cardHtml(m) {
     '<div class="q">' + entityThumb(m.conditionId) + esc(displayTitle(m)) + '</div>' +
     '<div class="ev">' + esc(categoryOf(m).label) + ' · ' + esc(m.eventTitle || '') + '</div>' + entityChips(m.conditionId) +
     '<div class="card-foot">' +
-      '<span class="lbl">Closed</span><span>' + fmtPct(m.finalProbability) + '</span>' +
+      '<span class="lbl">Closed</span><span>' + closedAt(m) + '</span>' +
       '<span class="lbl">Vol</span><span>' + fmtVol(m.volume) + '</span>' +
       '<span class="lbl">On</span><span>' + fmtDate(m.resolvedAt) + '</span>' +
     '</div></div>';

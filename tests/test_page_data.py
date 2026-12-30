@@ -67,6 +67,16 @@ class ResolvedList(unittest.TestCase):
         self.assertFalse(build_index.is_game_prop(rec("nba-phi-sac-2026-12-29", [NBA, GAME])))
         self.assertFalse(build_index.is_game_prop(rec("2026-nba-cup-winner", [NBA])))
 
+    def test_the_outcome_says_who_won(self):
+        out = build_index.settled_outcome
+        game = {"outcomes": ["76ers", "Kings"]}
+        self.assertEqual([out(game, 1.0), out(game, 0.0), out(game, None)], ["76ers", "Kings", None])
+        self.assertEqual(out({"outcomes": ["Yes", "No"]}, 0.0), "No")
+        over = {"question": "Nikola Jokić: Points O/U 29.5", "outcomes": ["Yes", "No"]}
+        self.assertEqual([out(over, 1.0), out(over, 0.0)], ["Over", "Under"])
+        self.assertEqual([out({}, 1.0), out({"outcomes": ["A"]}, 0.0), out({"outcomes": ["", None]}, 0.0)],
+                         ["Yes", "No", "No"])
+
     def test_a_settled_market_has_no_sparkline(self):
         now = datetime(2026, 12, 30, tzinfo=timezone.utc)
         rec = {"conditionId": "x", "history": [
