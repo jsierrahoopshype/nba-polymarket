@@ -2,7 +2,7 @@
    Global search (item 10). One component wired into every page via the
    .gsearch inputs that search_box() / the page templates emit (top + bottom).
 
-   Pure client-side: it reads the same index.json + entities.json the rest of
+   Pure client-side: it reads the same pages/live.json + entities.json the rest of
    the site already uses (no external service, no extra network beyond those
    two JSON files), builds a small in-memory corpus of market questions, player
    names and team names, and shows a debounced dropdown of matches that link to
@@ -18,8 +18,8 @@
   function buildCorpus() {
     if (loading) return loading;
     loading = Promise.all([
-      loadData('index.json').catch(function () { return { markets: [] }; }),
-      loadData('entities.json').catch(function () { return { markets: {} }; })
+      loadData('pages/live.json').catch(function () { return { markets: [] }; }),
+      loadData('pages/entities.json').catch(function () { return { markets: {} }; })
     ]).then(function (res) {
       var index = res[0], ents = res[1] || {};
       registerSlugs(index.markets);

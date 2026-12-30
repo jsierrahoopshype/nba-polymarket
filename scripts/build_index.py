@@ -2,7 +2,8 @@
 NBA Polymarket index builder.
 
 Reads every per-market history file and writes a single summary file,
-data/index.json, that the frontend pages load. It is deliberately standalone:
+data/index.json, for the scripts that run after it (the pages load the smaller
+files scripts/build_page_data.py makes from it). It is deliberately standalone:
 the poller (poll_polymarket.py) writes the raw history files, and this script
 turns them into a compact, display-ready index. The workflow runs the poller
 first, then this script.
@@ -41,6 +42,7 @@ Usage:
 """
 
 import json
+import re
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -240,7 +242,8 @@ def build_entry(record, now):
         "liquidity": latest.get("liquidity"),
         "delta24h": delta_over(points, now, 24, latest.get("oneDayPriceChange")),
         "delta7d": delta_over(points, now, 24 * 7, latest.get("oneWeekPriceChange")),
-        "sparkline": build_sparkline(points, now),
+        # a settled market never shows one, and they were half of this file
+        "sparkline": [] if record.get("resolved") else build_sparkline(points, now),
         "resolved": bool(record.get("resolved")),
         "resolvedAt": record.get("resolvedAt"),
     }
@@ -266,6 +269,19 @@ def sort_key(entry):
         return (0, -volume, "")
     # Resolved: sort after live, most recently resolved first.
     return (1, 0, entry.get("resolvedAt") or "")
+
+
+GAME_TAG = "100639"
+# nba-phi-sac-2026-12-29: the winner of a game. Its props carry more after the date.
+GAME_WINNER_SLUG = re.compile(r"nba-[a-z]{2,4}-[a-z]{2,4}-\d{4}-\d{2}-\d{2}")
+
+
+def is_game_prop(record):
+    """A single-game market other than the winner (points, spreads, totals...)."""
+    tags = record.get("tags") or []
+    if not any(isinstance(t, dict) and str(t.get("id")) == GAME_TAG for t in tags):
+        return False
+    return not GAME_WINNER_SLUG.fullmatch(record.get("slug") or "")
 
 
 def build_resolved_entry(record):
@@ -326,9 +342,11 @@ def main():
     }
 
     # resolved.json: the directory for docs/resolved.html. Unlike the index
-    # (which only keeps the last 7 days of resolved markets), this lists every
-    # resolved market load_market_files saw across the last two archive months.
-    resolved_records = [r for r in records if r.get("resolved")]
+    # (which only keeps the last 7 days of resolved markets), this covers the
+    # last two archive months. Single-game props stay out: there were 158,000 of
+    # them by December 2026 (89 MB, and GitHub refuses a file over 100 MB).
+    resolved_records = [r for r in records
+                        if r.get("resolved") and not is_game_prop(r)]
     resolved_entries = sorted(
         (build_resolved_entry(r) for r in resolved_records),
         key=lambda e: e.get("resolvedAt") or "",

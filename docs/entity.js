@@ -5,7 +5,7 @@
    shell — title, meta, heading, image, and a crawlable list of the entity's
    market questions in #markets — plus window.ENTITY with the matched market
    ids. This script swaps that static list for the live, volume-sorted table
-   pulled from index.json, reusing the shared helpers in app.js. If anything
+   pulled from pages/live.json, reusing the shared helpers in app.js. If anything
    fails, the static list stays put.
    ========================================================================== */
 (async function () {
@@ -15,7 +15,7 @@
   if (!wrap || !E.ids || !E.ids.length) return;   // no markets -> keep static msg
 
   let data;
-  try { data = await loadData('index.json'); }
+  try { data = await loadData('pages/live.json'); }
   catch (e) { return; }                            // keep the static SEO list
   await loadEntities();                            // for cross-links to other entities
   registerSlugs(data.markets);                     // route market links to /market/<slug>/
