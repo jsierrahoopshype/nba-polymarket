@@ -320,10 +320,16 @@ function render(record, entry, index) {
 
   const vol = entry ? entry.volume : null;
   const meta = [];
+  let first = '';           // a game's price is its first team's, so say whose
   if (resolved) {
     const when = (record && record.resolvedAt) || (entry && entry.resolvedAt);
-    const settled = isNum(rawCur) ? (rawCur >= 0.5 ? 'YES' : 'NO') : null;
-    if (settled) meta.push('<span class="resolved">✓ Settled ' + settled + '</span>');
+    // a game or a total names its outcomes ("76ers"/"Kings", "Over"/"Under")
+    const names = / O\/U /.test(m.question || '') ? ['Over', 'Under'] : (record && record.outcomes) || [];
+    const named = names.length === 2 && names[0] && names[1] && names[0] !== 'Yes';
+    if (named) first = esc(names[0]);
+    const settled = !isNum(rawCur) ? null
+      : named ? esc(names[rawCur >= 0.5 ? 0 : 1]) : (rawCur >= 0.5 ? 'YES' : 'NO');
+    if (settled) meta.push('<span class="resolved">✓ Settled: ' + settled + '</span>');
     if (when) meta.push('Resolved ' + fmtDate(when));
   } else {
     const end = (record && record.endDate) || (entry && entry.endDate);
@@ -340,7 +346,7 @@ function render(record, entry, index) {
   const probCls = resolved ? (isNum(rawCur) && rawCur >= 0.5 ? 'pos' : 'neg') : 'flat';
   const probSub = curInfo.normalized
     ? '<div class="sub">raw YES ' + fmtPct(curInfo.raw) + '</div>'
-    : (resolved ? '<div class="sub">settled</div>' : '');
+    : (resolved ? '<div class="sub">settled' + (first ? ', ' + first : '') + '</div>' : '');
   const cards =
     '<div class="stat-cards">' +
       '<div class="stat-card"><div class="lbl">Implied probability' +

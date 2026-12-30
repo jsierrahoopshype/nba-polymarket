@@ -255,6 +255,20 @@ function displayTitle(m) {
   return q;
 }
 
+/* How a settled market ended, and the price that outcome closed at. Most say
+   Yes or No; a game says the winner and a total says Over or Under. The stored
+   price is always the first outcome's, so the second one's is the rest. */
+function outcomeBadge(m) {
+  if (m.outcome === 'Yes') return '<span class="oc yes">YES</span>';
+  if (m.outcome === 'No')  return '<span class="oc no">NO</span>';
+  if (m.outcome) return '<span class="oc named">' + esc(m.outcome) + '</span>';
+  return '<span class="dash">—</span>';
+}
+function closedAt(m) {
+  const p = m.finalProbability;
+  return fmtPct(isNum(p) && m.outcome && m.outcome !== 'Yes' && m.outcome !== 'No' && p < 0.5 ? 1 - p : p);
+}
+
 /* "Settled" badge for resolved markets — shown wherever a market renders so a
    recently-resolved market never reads as live odds. */
 function settledBadge(m) {
