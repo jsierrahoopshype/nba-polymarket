@@ -169,7 +169,7 @@ function wire() {
 (async function () {
   const app = document.getElementById('app');
   try {
-    const data = await loadData('index.json');
+    const data = await loadData('pages/live.json');
     document.getElementById('stamp').textContent =
       data.lastUpdated ? 'Updated ' + fmtStamp(data.lastUpdated) : '';
     await loadEntities();

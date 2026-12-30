@@ -13,6 +13,7 @@ on:
 # Allow the job to push commits back to the branch.
 permissions:
   contents: write
+  issues: write   # the file-size alert at the end
 
 # Never let two poll runs overlap, and never cancel one that is mid-commit.
 concurrency:
@@ -54,6 +55,9 @@ jobs:
       - name: Build entity pages
         run: python scripts/build_entities.py
 
+      - name: Build the small files the pages load
+        run: python scripts/build_page_data.py
+
       - name: Build bar-chart-race data
         run: python scripts/build_races.py
 
@@ -84,3 +88,19 @@ jobs:
             git commit -m "data: poll $(date -u '+%Y-%m-%d %H:%M') UTC"
             git push
           fi
+
+      - name: Alert when a data file gets too big (GitHub issue, so an email)
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TITLE: "DOWN: Polymarket data file too big"
+        # One open issue at a time. The pages stop loading past the first limit,
+        # and GitHub refuses the push past 100 MB. Never fails the poll.
+        run: |
+          big=$(python scripts/build_page_data.py --check-sizes) || exit 0
+          [ -n "$big" ] || exit 0
+          echo "$big"
+          open=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --search "in:title \"$TITLE\"" --json number --jq length) || exit 0
+          [ "$open" = "0" ] || exit 0
+          printf '@jsierrahoopshype The Polymarket tracker has a data file that is getting too big:\n\n%s\n\nPages may stop loading, or updates may stop. Give this to Claude Code: "Make the files listed in this issue smaller; the rules are in scripts/build_page_data.py and scripts/build_index.py". Close the issue once it is fixed.\n' "$big" > /tmp/issue.md
+          gh issue create --repo "$GITHUB_REPOSITORY" --title "$TITLE" --body-file /tmp/issue.md || echo "could not open the issue (non-fatal)"

@@ -14,7 +14,7 @@ let RACE_CHART = null;
 let HISTORY = [];     // [[ms, prob], ...] ascending, prob non-null
 let NORM = null;      // conditionId -> normalized probability (from the index)
 
-/* like loadData but reuses the base already discovered by the index.json load. */
+/* like loadData but reuses the base already discovered by the pages/live.json load. */
 async function loadMarketFile(path) {
   const r = await fetch((typeof _dataBase === 'string' ? _dataBase : '../data/') + path);
   if (!r.ok) throw new Error('HTTP ' + r.status);
@@ -28,7 +28,7 @@ async function loadMarketRecord(id, resolvedAt) {
   if (resolvedAt) months.add(resolvedAt.slice(0, 7));
   const now = new Date();
   for (let k = 0; k < 4; k++) {
-    const d = new Date(now.getFullYear(), now.getMonth() - k, 1);
+    const d = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth() - k, 1));   // UTC, like the folder names: local midnight is last month east of London
     months.add(d.toISOString().slice(0, 7));
   }
   months.forEach(mm => cands.push('archive/' + mm + '/' + id + '.json'));
@@ -452,7 +452,7 @@ function render(record, entry, index) {
   const id = M ? M.conditionId : new URLSearchParams(location.search).get('id');
   if (!id) { app.innerHTML = '<div class="empty">No market id in the URL.</div>'; return; }
   try {
-    const index = await loadData('index.json');            // also sets _dataBase
+    const index = await loadData('pages/live.json');            // also sets _dataBase
     registerSlugs(index.markets);
     const entry = (index.markets || []).find(x => x.conditionId === id) || null;
 

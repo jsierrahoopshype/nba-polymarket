@@ -9,8 +9,10 @@ There are three kinds of files, all under the `data/` folder:
 
 | File | What it is | Written by |
 | --- | --- | --- |
-| `data/index.json` | One summary list of every market worth showing right now. The pages load this first. | `scripts/build_index.py` |
-| `data/resolved.json` | A slim directory of markets resolved in the last two months, for the Resolved page. | `scripts/build_index.py` |
+| `data/pages/live.json` | What the pages load first: the open markets, plus the few settled ones they show. Cut from the index, with slimmer tags and sparklines. | `scripts/build_page_data.py` |
+| `data/pages/entities.json` | `entities.json` cut down to the markets the pages show. | `scripts/build_page_data.py` |
+| `data/index.json` | One summary list of every open or recently settled market. The scripts read it; it is too big for a page. | `scripts/build_index.py` |
+| `data/resolved.json` | A slim directory of markets resolved in the last two months, for the Resolved page. No single-game props. | `scripts/build_index.py` |
 | `data/entities.json` | Maps a market to its matched player(s)/team(s): a `primary` for the row thumbnail and `all` for the clickable chips. | `scripts/build_entities.py` |
 | `data/markets/<conditionId>.json` | The full history of one live market. One file per market. | `scripts/poll_polymarket.py` |
 | `data/archive/<YYYY-MM>/<conditionId>.json` | A frozen, resolved market, filed under the month it resolved. | `scripts/poll_polymarket.py` |
@@ -155,9 +157,9 @@ Each entry in `markets`:
 
 ## The resolved directory: `data/resolved.json`
 
-A slim companion to the index, rebuilt every cycle alongside it, listing every
-market that resolved in the last two archive months (the Resolved page reads
-it). It is *not* the full history — that still lives in the archive file the
+A slim companion to the index, rebuilt every cycle alongside it, listing the
+markets that resolved in the last two archive months (the Resolved page reads
+it): season-long markets and game winners, not single-game props. It is *not* the full history — that still lives in the archive file the
 page links to. Same top level as the index (`lastUpdated`, `count`, `markets`).
 
 Each entry: `conditionId`, `slug`, `question`, `eventSlug`, `eventTitle`,

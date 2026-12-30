@@ -163,7 +163,7 @@ const IMG_FALLBACK = "this.onerror=null;this.style.display='none'";
 let ENTITY_MAP = {};
 async function loadEntities() {
   try {
-    const d = await loadData('entities.json');
+    const d = await loadData('pages/entities.json');
     ENTITY_MAP = (d && d.markets) || {};
   } catch (e) { ENTITY_MAP = {}; }
   return ENTITY_MAP;
@@ -282,7 +282,7 @@ function esc(s) {
     c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 }
 
-/* conditionId -> slug, populated from index.json by registerSlugs. Lets
+/* conditionId -> slug, populated from pages/live.json by registerSlugs. Lets
    marketUrl point at the pre-generated SEO page docs/market/<slug>/ when one
    exists, and fall back to docs/market.html?id= otherwise. */
 let MARKET_SLUG = {};
