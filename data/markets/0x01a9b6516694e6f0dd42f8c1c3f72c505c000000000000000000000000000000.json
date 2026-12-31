@@ -1,0 +1,63 @@
+{
+  "conditionId": "0x01a9b6516694e6f0dd42f8c1c3f72c505c000000000000000000000000000000",
+  "slug": "nba-den-min-2026-12-31-2q-spread-away-2pt5",
+  "question": "2Q Spread: Nuggets (-2.5)",
+  "eventSlug": "nba-den-min-2026-12-31",
+  "eventTitle": "Nuggets vs. Timberwolves",
+  "eventId": "1583723",
+  "clobTokenIds": [
+    "752168314924717788377670506337414500393539921287836894169332552509941612544",
+    "752168314924717788377670506337414500393539921287836894169332552509941612545"
+  ],
+  "outcomes": [
+    "Nuggets",
+    "Timberwolves"
+  ],
+  "endDate": "2026-12-31T21:00:00Z",
+  "negRisk": false,
+  "tags": [
+    {
+      "id": "1",
+      "label": "Sports",
+      "slug": "sports",
+      "forceShow": false,
+      "publishedAt": "2023-10-24 22:37:50.296+00",
+      "updatedBy": 15,
+      "createdAt": "2023-10-24T22:37:50.31Z",
+      "updatedAt": "2026-12-22T15:00:04.445199Z",
+      "forceHide": true
+    },
+    {
+      "id": "745",
+      "label": "NBA",
+      "slug": "nba",
+      "forceShow": false,
+      "publishedAt": "2023-12-18 18:24:38.08+00",
+      "createdAt": "2023-12-18T18:24:38.098Z",
+      "updatedAt": "2026-12-22T15:01:18.16955Z"
+    },
+    {
+      "id": "100639",
+      "label": "Games",
+      "slug": "games",
+      "forceShow": false,
+      "createdAt": "2024-09-23T22:41:37.670714Z",
+      "updatedAt": "2026-12-22T15:03:43.242656Z"
+    },
+    {
+      "id": "28",
+      "label": "Basketball",
+      "slug": "basketball",
+      "forceShow": false,
+      "publishedAt": "2023-11-02 21:04:25.152+00",
+      "createdAt": "2023-11-02T21:04:25.158Z",
+      "updatedAt": "2026-12-22T15:00:06.092987Z"
+    }
+  ],
+  "resolved": false,
+  "resolvedAt": null,
+  "backfilled": true,
+  "history": [
+{"timestamp":"2026-12-31T13:28:21Z","impliedProbability":0.395,"volume24hr":null,"volume":null,"liquidity":null,"spread":null,"oneDayPriceChange":null,"oneWeekPriceChange":null}
+  ]
+}
