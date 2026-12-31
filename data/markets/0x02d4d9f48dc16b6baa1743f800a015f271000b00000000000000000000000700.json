@@ -1,0 +1,54 @@
+{
+  "conditionId": "0x02d4d9f48dc16b6baa1743f800a015f271000b00000000000000000000000700",
+  "slug": "nba-lal-nop-2026-12-31-exact-margin-home-11-15",
+  "question": "Exact Margin: Pelicans by 11-15",
+  "eventSlug": "nba-lal-nop-2026-12-31-exact-margin",
+  "eventTitle": "Lakers vs. Pelicans - Exact Margin",
+  "eventId": "1646507",
+  "clobTokenIds": [
+    "1280701547012391930064839809213684238369112535878143453316448292322806859520",
+    "1280701547012391930064839809213684238369112535878143453316448292322806859521"
+  ],
+  "outcomes": [
+    "Yes",
+    "No"
+  ],
+  "endDate": "2027-01-01T01:00:00Z",
+  "negRisk": true,
+  "tags": [
+    {
+      "id": "1",
+      "label": "Sports",
+      "slug": "sports",
+      "forceShow": false,
+      "publishedAt": "2023-10-24 22:37:50.296+00",
+      "updatedBy": 15,
+      "createdAt": "2023-10-24T22:37:50.31Z",
+      "updatedAt": "2026-12-22T15:00:04.445199Z",
+      "forceHide": true
+    },
+    {
+      "id": "745",
+      "label": "NBA",
+      "slug": "nba",
+      "forceShow": false,
+      "publishedAt": "2023-12-18 18:24:38.08+00",
+      "createdAt": "2023-12-18T18:24:38.098Z",
+      "updatedAt": "2026-12-22T15:01:18.16955Z"
+    },
+    {
+      "id": "100639",
+      "label": "Games",
+      "slug": "games",
+      "forceShow": false,
+      "createdAt": "2024-09-23T22:41:37.670714Z",
+      "updatedAt": "2026-12-22T15:03:43.242656Z"
+    }
+  ],
+  "resolved": false,
+  "resolvedAt": null,
+  "backfilled": true,
+  "history": [
+{"timestamp":"2026-12-31T13:38:21Z","impliedProbability":0.495,"volume24hr":null,"volume":null,"liquidity":null,"spread":null,"oneDayPriceChange":null,"oneWeekPriceChange":null}
+  ]
+}
