@@ -1,0 +1,63 @@
+{
+  "conditionId": "0x01b6f0345efdfb93a2d37368b6f9c754f7000000000000000000000000000000",
+  "slug": "nba-cle-mil-2027-01-15",
+  "question": "Cavaliers vs. Bucks",
+  "eventSlug": "nba-cle-mil-2027-01-15",
+  "eventTitle": "Cavaliers vs. Bucks",
+  "eventId": "1649458",
+  "clobTokenIds": [
+    "775536845417226611770225316107491744951380223511151505151008656048288432128",
+    "775536845417226611770225316107491744951380223511151505151008656048288432129"
+  ],
+  "outcomes": [
+    "Cavaliers",
+    "Bucks"
+  ],
+  "endDate": "2027-01-16T01:00:00Z",
+  "negRisk": false,
+  "tags": [
+    {
+      "id": "1",
+      "label": "Sports",
+      "slug": "sports",
+      "forceShow": false,
+      "publishedAt": "2023-10-24 22:37:50.296+00",
+      "updatedBy": 15,
+      "createdAt": "2023-10-24T22:37:50.31Z",
+      "updatedAt": "2026-12-22T15:00:04.445199Z",
+      "forceHide": true
+    },
+    {
+      "id": "745",
+      "label": "NBA",
+      "slug": "nba",
+      "forceShow": false,
+      "publishedAt": "2023-12-18 18:24:38.08+00",
+      "createdAt": "2023-12-18T18:24:38.098Z",
+      "updatedAt": "2026-12-22T15:01:18.16955Z"
+    },
+    {
+      "id": "100639",
+      "label": "Games",
+      "slug": "games",
+      "forceShow": false,
+      "createdAt": "2024-09-23T22:41:37.670714Z",
+      "updatedAt": "2026-12-22T15:03:43.242656Z"
+    },
+    {
+      "id": "28",
+      "label": "Basketball",
+      "slug": "basketball",
+      "forceShow": false,
+      "publishedAt": "2023-11-02 21:04:25.152+00",
+      "createdAt": "2023-11-02T21:04:25.158Z",
+      "updatedAt": "2026-12-22T15:00:06.092987Z"
+    }
+  ],
+  "resolved": false,
+  "resolvedAt": null,
+  "backfilled": true,
+  "history": [
+{"timestamp":"2027-01-01T05:29:21Z","impliedProbability":0.5,"volume24hr":null,"volume":null,"liquidity":null,"spread":null,"oneDayPriceChange":null,"oneWeekPriceChange":null}
+  ]
+}
