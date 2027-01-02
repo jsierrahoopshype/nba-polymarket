@@ -1,13 +1,13 @@
 {
-  "conditionId": "0x01f244b7eb542b23e4e106f5235f17a6e8000000000000000000000000000000",
-  "slug": "nba-orl-det-2027-01-01-2h-team-total-orl-51pt5",
-  "question": "Magic 2H Team Total: O/U 51.5",
+  "conditionId": "0x0119fe8cf60dfa9af528a9e95583225fb0000000000000000000000000000000",
+  "slug": "nba-orl-det-2027-01-01-2h-team-total-det-56pt5",
+  "question": "Pistons 2H Team Total: O/U 56.5",
   "eventSlug": "nba-orl-det-2027-01-01",
   "eventTitle": "Magic vs. Pistons",
   "eventId": "1583728",
   "clobTokenIds": [
-    "880364115464470704498355273602575592174659927263293454151838907271936475136",
-    "880364115464470704498355273602575592174659927263293454151838907271936475137"
+    "498240869079918548376857453993808868136007925585145401184700924336281747456",
+    "498240869079918548376857453993808868136007925585145401184700924336281747457"
   ],
   "outcomes": [
     "Over",
@@ -54,8 +54,8 @@
       "updatedAt": "2026-12-22T15:00:06.092987Z"
     }
   ],
-  "resolved": false,
-  "resolvedAt": null,
+  "resolved": true,
+  "resolvedAt": "2027-01-02T03:38:38Z",
   "backfilled": true,
   "history": [
 {"timestamp":"2027-01-01T21:45:57Z","impliedProbability":0.5,"volume24hr":0.0,"volume":null,"liquidity":null,"spread":1.0,"oneDayPriceChange":null,"oneWeekPriceChange":null},
@@ -84,6 +84,7 @@
 {"timestamp":"2027-01-02T02:47:41Z","impliedProbability":0.5,"volume24hr":0.0,"volume":null,"liquidity":null,"spread":1.0,"oneDayPriceChange":null,"oneWeekPriceChange":null},
 {"timestamp":"2027-01-02T02:56:30Z","impliedProbability":0.5,"volume24hr":0.0,"volume":null,"liquidity":null,"spread":1.0,"oneDayPriceChange":null,"oneWeekPriceChange":null},
 {"timestamp":"2027-01-02T03:13:34Z","impliedProbability":0.495,"volume24hr":0.0,"volume":null,"liquidity":4.0,"spread":0.99,"oneDayPriceChange":null,"oneWeekPriceChange":null},
-{"timestamp":"2027-01-02T03:29:09Z","impliedProbability":0.095,"volume24hr":0.0,"volume":null,"liquidity":1428.3328,"spread":0.19,"oneDayPriceChange":null,"oneWeekPriceChange":null}
+{"timestamp":"2027-01-02T03:29:09Z","impliedProbability":0.095,"volume24hr":0.0,"volume":null,"liquidity":1425.6,"spread":0.19,"oneDayPriceChange":null,"oneWeekPriceChange":null},
+{"timestamp":"2027-01-02T03:38:38Z","impliedProbability":0.0,"volume24hr":0.0,"volume":null,"liquidity":0.0,"spread":0.01,"oneDayPriceChange":null,"oneWeekPriceChange":null}
   ]
 }
